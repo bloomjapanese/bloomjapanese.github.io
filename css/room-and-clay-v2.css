@@ -2,9 +2,9 @@
 .site-demo .chapter-set{align-items:flex-start;padding-top:14px;height:300px}
 .site-demo .view[data-view] .chapter-set .chapter{width:580px;max-width:calc(100% - 180px);min-height:0;padding:20px 30px 21px}
 .site-demo .view[data-view] .chapter-set .chapter::before{border-width:25px;border-image-width:25px;filter:drop-shadow(0 3px 2px #335f3d18)}
-.site-demo .view[data-view] .chapter-set .chapter .eyebrow{font-size:9px;letter-spacing:.21em;margin-bottom:6px}
-.site-demo .view[data-view] .chapter-set .chapter h1{font-size:35px;line-height:1.05;margin-bottom:7px}
-.site-demo .view[data-view] .chapter-set .chapter p{font-size:18px;line-height:1.25}
+.site-demo .view[data-view] .chapter-set .chapter .eyebrow{font-size:0.5625rem;letter-spacing:.21em;margin-bottom:6px}
+.site-demo .view[data-view] .chapter-set .chapter h1{font-size:2.1875rem;line-height:1.05;margin-bottom:7px}
+.site-demo .view[data-view] .chapter-set .chapter p{font-size:1.125rem;line-height:1.25}
 .site-demo .chapter-set .chapter-prop{width:90px;height:90px;bottom:14px}
 /* 24 additional placements using existing clay art. */
 .added-clay{object-fit:contain;pointer-events:none;flex:none}
@@ -20,18 +20,18 @@
 .gallery-extra-pair{display:flex;justify-content:center;gap:18px;margin:14px 0 0;height:65px}
 .gallery-extra-pair>.added-clay{width:65px;height:65px}
 .gallery-shelf>.added-clay{width:62px;height:65px;align-self:flex-end;margin-bottom:8px}
-@media(min-width:701px) and (max-width:1000px){.site-demo .view[data-view] .chapter-set .chapter{max-width:calc(100% - 100px)}.site-demo .view[data-view] .chapter-set .chapter h1{font-size:33px}}
+@media(min-width:701px) and (max-width:1000px){.site-demo .view[data-view] .chapter-set .chapter{max-width:calc(100% - 100px)}.site-demo .view[data-view] .chapter-set .chapter h1{font-size:2.0625rem}}
 @media(max-width:700px){
  .site-demo .chapter-set{height:290px;padding-top:10px}
  .site-demo .view[data-view] .chapter-set .chapter{width:calc(100% - 26px);max-width:none;min-height:0;padding:16px 21px 18px}
  .site-demo .view[data-view] .chapter-set .chapter::before{border-width:22px;border-image-width:22px}
- .site-demo .view[data-view] .chapter-set .chapter .eyebrow{font-size:8px;letter-spacing:.16em;margin-bottom:5px}
- .site-demo .view[data-view] .chapter-set .chapter h1{font-size:28px;line-height:1.05;margin-bottom:6px}
- .site-demo .view[data-view] .chapter-set .chapter p{font-size:16px;line-height:1.2}
+ .site-demo .view[data-view] .chapter-set .chapter .eyebrow{font-size:0.5rem;letter-spacing:.16em;margin-bottom:5px}
+ .site-demo .view[data-view] .chapter-set .chapter h1{font-size:1.75rem;line-height:1.05;margin-bottom:6px}
+ .site-demo .view[data-view] .chapter-set .chapter p{font-size:1rem;line-height:1.2}
  .site-demo .chapter-set .chapter-prop{width:62px;height:62px;bottom:10px}
  .site-demo .clay-accent-heading{gap:8px}.clay-accent-heading>.added-clay{width:34px;height:42px}
- .site-demo .clay-accent-heading h2{flex:1;max-width:none;min-width:0;width:auto;font-size:25px;padding:17px 13px 20px}
+ .site-demo .clay-accent-heading h2{flex:1;max-width:none;min-width:0;width:auto;font-size:1.5625rem;padding:17px 13px 20px}
  .room-frame>.added-clay{width:54px;height:54px;bottom:-22px}.room-frame>.added-clay.accent-left{left:18px}.room-frame>.added-clay.accent-right{right:18px}
  .lesson-marker>.added-clay{width:49px;height:49px}.gallery-intro-accent{width:34px;height:34px;margin-right:6px}
- .gallery-shelf>.added-clay{width:35px;height:45px}.site-demo .gallery-shelf{gap:5px}.site-demo .gallery-shelf>.clay-prop{width:53px;height:75px}.site-demo .gallery-shelf>p{font-size:21px}
+ .gallery-shelf>.added-clay{width:35px;height:45px}.site-demo .gallery-shelf{gap:5px}.site-demo .gallery-shelf>.clay-prop{width:53px;height:75px}.site-demo .gallery-shelf>p{font-size:1.3125rem}
 }

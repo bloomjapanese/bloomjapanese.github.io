@@ -2,19 +2,19 @@
 .site-demo .hero-stage.home-zoom{max-width:600px;height:300px;aspect-ratio:auto}
 .site-demo .about-stage{width:100%;max-width:960px;height:300px}
 .site-demo .view[data-view=about] .chapter{top:4px;width:430px;max-width:calc(100% - 30px);min-height:90px;padding:8px 34px}
-.site-demo .view[data-view=about] .chapter .eyebrow{font-size:10px;margin-bottom:2px}
-.site-demo .view[data-view=about] .chapter h1{font-size:27px;margin-bottom:2px}
-.site-demo .view[data-view=about] .chapter p{font-size:16px}
+.site-demo .view[data-view=about] .chapter .eyebrow{font-size:0.625rem;margin-bottom:2px}
+.site-demo .view[data-view=about] .chapter h1{font-size:1.6875rem;margin-bottom:2px}
+.site-demo .view[data-view=about] .chapter p{font-size:1rem}
 .site-demo .about-portrait{width:132px;height:168px;top:105px}
 .site-demo .about-portrait::after{inset:-8px -10px -5px}
-.site-demo .about-portrait figcaption{font-size:14px;padding-top:7px;left:-50px;right:-50px}
+.site-demo .about-portrait figcaption{font-size:0.875rem;padding-top:7px;left:-50px;right:-50px}
 @media(max-width:700px){
  .site-demo .hero-stage.home-zoom{height:290px;aspect-ratio:auto}
  .home-zoom .zoom-world{width:calc(100% * 166 / 100);min-width:580px;left:50%;transform:translateX(-50%);top:auto;bottom:-58px}
  .site-demo .about-stage{height:290px}
  .site-demo .view[data-view=about] .chapter{width:94%;max-width:none;padding:8px 26px}
- .site-demo .view[data-view=about] .chapter h1{font-size:26px}
- .site-demo .view[data-view=about] .chapter p{font-size:16px}
+ .site-demo .view[data-view=about] .chapter h1{font-size:1.625rem}
+ .site-demo .view[data-view=about] .chapter p{font-size:1rem}
  .site-demo .about-portrait{width:126px;height:160px;top:102px}
 }
 /* Keep the original caption legible over the smaller room crop. */

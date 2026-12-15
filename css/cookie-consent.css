@@ -6,5 +6,5 @@
 #cookieSettings { min-height:44px; }
 @media(max-width:700px) {
   #cookieBanner { padding:24px; }
-  #cookieBanner .ja { display:block; font-size:12px; line-height:1.5; }
+  #cookieBanner .ja { display:block; font-size:0.75rem; line-height:1.5; }
 }

@@ -2,7 +2,7 @@
 :root{--e-gallery:url('../img/european-clay/gallery.webp');--e-cafe:url('../img/european-clay/cafe.webp');--e-corners:url('../img/european-clay/corners.webp');--e-oval:url('../img/european-clay/oval.webp');--e-chapter:url('../img/european-clay/chapter.webp');--e-lesson:url('../img/european-clay/lesson.webp');--chapter-art:var(--e-chapter)}
 .site-demo .chapter::before,.site-demo .section-title h2::before{border:0!important;border-image:none!important;background:var(--e-chapter) center/100% 100% no-repeat!important;filter:none!important}
 .site-demo .home-title{height:190px;padding-inline:60px}
-.site-demo .home-title h1{white-space:nowrap;font-size:47px}
+.site-demo .home-title h1{white-space:nowrap;font-size:2.9375rem}
 .site-demo .section-title h2{padding:24px 46px 27px}
 .site-demo .view:not([data-view=home]) .chapter{padding-inline:65px}
 .site-demo .view[data-view] .chapter-set .chapter{padding:22px 44px 25px}
@@ -12,7 +12,7 @@
 .site-demo .theme-card.theme-2{--e-frame:var(--e-corners);--e-slice:36% 18%;}
 .site-demo .theme-card.theme-3{--e-frame:var(--e-chapter);--e-slice:30% 10%;--e-rim:38px}
 .site-demo .theme-card>.room{border-radius:17px;height:195px}
-.site-demo .theme-card .card-content h3{margin-right:42px;font-size:21px}
+.site-demo .theme-card .card-content h3{margin-right:42px;font-size:1.3125rem}
 .site-demo .paper{--e-frame:var(--e-cafe);--e-slice:18% 23%;--e-rim:40px;padding:38px 30px 35px}
 .site-demo .paper:nth-child(2){--e-frame:var(--e-corners);--e-slice:36% 18%;}
 .site-demo .paper:nth-child(3){--e-frame:var(--e-gallery);--e-slice:25% 19%;}
@@ -23,7 +23,7 @@
 .site-demo .about-portrait::before{border:0!important;border-image:none!important;background:none!important}
 .site-demo .about-portrait::after{content:'';display:block!important;position:absolute;inset:-13px -15px -9px;z-index:2;background:var(--e-oval) center/100% 100% no-repeat;pointer-events:none}
 .site-demo .about-portrait img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:center 16%}
-.site-demo .about-portrait figcaption{position:absolute;top:100%;left:-35px;right:-35px;padding:15px 0 0;font-size:20px}
+.site-demo .about-portrait figcaption{position:absolute;top:100%;left:-35px;right:-35px;padding:15px 0 0;font-size:1.25rem}
 .site-demo .about-stage{height:625px}
 .site-demo .theme-section .room-frame::before{border-image-source:var(--e-cafe);border-image-slice:24% fill}
 .site-demo .theme-2 .room-frame::before{border-image-source:var(--e-corners)}
@@ -55,14 +55,14 @@
 .site-demo .clay-clip{display:none}
 .site-demo .links a[aria-current=page]{color:#244d6b!important}
 .site-demo .scattered-daisy{z-index:3}
-@media(max-width:1000px) and (min-width:701px){.site-demo .theme-card .card-content h3{margin-right:0;font-size:20px}.site-demo .theme-card>.room{height:145px}.site-demo .paper{padding-inline:26px}.site-demo .study-tabs>a{padding:30px 23px}}
+@media(max-width:1000px) and (min-width:701px){.site-demo .theme-card .card-content h3{margin-right:0;font-size:1.25rem}.site-demo .theme-card>.room{height:145px}.site-demo .paper{padding-inline:26px}.site-demo .study-tabs>a{padding:30px 23px}}
 @media(max-width:700px){
- .site-demo .home-title{height:148px;padding-inline:25px}.site-demo .home-title h1{font-size:clamp(22px,6.7vw,40px);letter-spacing:-.035em;white-space:nowrap}
- .site-demo .section-title h2{padding:22px 28px 26px;font-size:27px}
+ .site-demo .home-title{height:148px;padding-inline:25px}.site-demo .home-title h1{font-size:clamp(1.375rem,6.7vw,2.5rem);letter-spacing:-.035em;white-space:nowrap}
+ .site-demo .section-title h2{padding:22px 28px 26px;font-size:1.6875rem}
  .site-demo .view:not([data-view=home]) .chapter{padding-inline:35px}
  .site-demo .view[data-view] .chapter-set .chapter{padding:17px 28px 20px}
- .site-demo .about-stage{height:615px}.site-demo .about-portrait{width:230px;height:300px;top:245px;padding:0}.site-demo .about-portrait img{height:100%}.site-demo .about-portrait figcaption{font-size:18px}
- .site-demo .theme-card{padding:28px 22px 32px!important}.site-demo .theme-card>.room{height:auto}.site-demo .theme-card .card-content h3{font-size:22px}
+ .site-demo .about-stage{height:615px}.site-demo .about-portrait{width:230px;height:300px;top:245px;padding:0}.site-demo .about-portrait img{height:100%}.site-demo .about-portrait figcaption{font-size:1.125rem}
+ .site-demo .theme-card{padding:28px 22px 32px!important}.site-demo .theme-card>.room{height:auto}.site-demo .theme-card .card-content h3{font-size:1.375rem}
  .site-demo .letter-note{padding:35px 30px 39px}.site-demo .academic-note{padding:32px 28px}.site-demo .paper{padding:37px 30px}
  .site-demo .field-note{padding:29px 25px}.site-demo .dl-card{padding:39px 28px 35px}.site-demo .study-tabs>a{padding:33px 27px}
  .site-demo .panel{padding:38px 25px;--e-rim:32px}.site-demo .consent{padding:32px 26px;--e-rim:29px}

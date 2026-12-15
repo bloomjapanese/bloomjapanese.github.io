@@ -1,8 +1,8 @@
 /* Existing home CTAs placed at the desk; original text and destinations retained. */
 .site-demo .home-zoom .hero-actions{position:absolute;z-index:5;left:50%;bottom:8px;transform:translateX(-50%);width:calc(100% - 38px);max-width:510px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;padding:0;margin:0;background:transparent;border:0}
-.site-demo .home-zoom .hero-actions .btn{min-width:0;width:100%;max-width:none;min-height:44px;padding:8px 13px;font-size:16px;line-height:1.15;--clay-rim:21px}
+.site-demo .home-zoom .hero-actions .btn{min-width:0;width:100%;max-width:none;min-height:44px;padding:8px 13px;font-size:1rem;line-height:1.15;--clay-rim:21px}
 @media(max-width:700px){
  .site-demo .home-zoom .hero-actions{bottom:2px;width:calc(100% - 20px);gap:10px}
- .site-demo .home-zoom .hero-actions .btn{font-size:clamp(12px,3.3vw,14px);padding:7px 8px;min-height:44px;--clay-rim:18px}
+ .site-demo .home-zoom .hero-actions .btn{font-size:clamp(0.75rem,3.3vw,0.875rem);padding:7px 8px;min-height:44px;--clay-rim:18px}
  .site-demo .home-zoom .hero-actions .cta-icon{display:none}
 }

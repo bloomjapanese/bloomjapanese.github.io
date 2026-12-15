@@ -108,5 +108,5 @@
 .paper:nth-child(2){background:var(--peach);--clay-edge:#e7b59e;--clay-shade:#dca78c4d}
 .paper:nth-child(3),.study-tabs>a:nth-child(3){background:var(--sky);--clay-edge:#aecfde;--clay-shade:#8ebbd04d}
 .explore-directory>a>.clay-letter{flex:none;display:block}
-.clay-letter>span[lang]{font-size:36px}
-@media(max-width:700px){.clay-letter>span[lang]{font-size:29px}}
+.clay-letter>span[lang]{font-size:2.25rem}
+@media(max-width:700px){.clay-letter>span[lang]{font-size:1.8125rem}}
