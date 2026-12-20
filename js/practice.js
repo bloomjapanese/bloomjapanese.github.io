@@ -239,7 +239,7 @@ function showResult(){
 function garden(newChar){
   const total=learned.size;
   $('total').textContent=total===0?'Every character you learn grows a flower. Pick one below to start.':
-    total===1?'Your first flower! Which character will you learn next?':total+' flowers for '+total+' characters you know.';
+    total===1?'You’ve learned one character! Which one will you learn next?':total+' flowers for '+total+' characters you know.';
   const blooms=$('blooms'),beds=$('beds'),log=$('log');
   blooms.replaceChildren();beds.replaceChildren();log.replaceChildren();
   const colors=['pink','pink','yellow'];

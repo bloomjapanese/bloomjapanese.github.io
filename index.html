@@ -41,6 +41,7 @@ window.SITE = {
 <link rel="stylesheet" href="css/kana-videos.css?v=20261220-4">
 <link rel="stylesheet" href="town/entry.css?v=town-walk-1">
 <link rel="stylesheet" href="css/practice.css?v=1">
+<link rel="stylesheet" href="town/daily.css?v=1">
 </head>
 <body class="chapter-demo site-demo">
 <a class="skip" href="#main-content">Skip to content</a>
@@ -202,6 +203,7 @@ window.SITE = {
   <small>Single player · No microphone needed</small>
   <a class="town-map-jump" href="#town/town-map"><img src="img/clay-library/58_folded_map.webp" alt="" width="32" height="28">Choose a place on the map <span aria-hidden="true">↓</span></a>
  </section>
+ <section id="daily" aria-label="Today’s mission" tabindex="-1"></section>
  <section class="town-phrases" aria-labelledby="town-phrases-title">
   <h2 id="town-phrases-title">Japanese around town</h2>
   <p class="town-listening-tip">Tap a card to hear Daisy say it one beat at a time.</p>
@@ -361,7 +363,8 @@ window.SITE = {
     <div class="pr-pane" data-tool="garden" hidden>
       <h1 tabindex="-1">My Japanese garden</h1>
       <p class="pr-intro" id="pr-total" aria-live="polite"></p>
-      <div class="pr-scene" aria-hidden="true"><div id="pr-blooms"></div></div>
+      <div class="pr-scene" aria-hidden="true"><div id="pr-blooms"></div><div id="dm-blooms"></div></div>
+      <div id="dm-garden"></div>
       <div id="pr-beds" class="pr-beds"></div>
       <div class="pr-box pr-log">
         <p id="pr-log-note"></p>
@@ -385,5 +388,5 @@ window.SITE = {
 <script src="js/consent.js?v=20261220-5" defer></script>
 <script src="js/enhancements.js?v=20261209-5" defer></script><script src="js/clay-story-v3.js?v=20261220-3" defer></script><script src="js/reading-and-controls.js?v=20261209-1" defer></script><script src="js/clay-lettering.js?v=20261220-town" defer></script><script src="js/clay-delight.js?v=20261210-2" defer></script><script src="js/clay-library.js?v=20261210-2" defer></script><script src="js/kana-data.js?v=1" defer></script>
 <script src="js/names.js?v=1" defer></script>
-<script src="js/practice.js?v=1" defer></script><script defer src="town/film/player.js"></script>
-<script defer src="town/landing.js?v=town-walk-1"></script></body></html>
+<script src="js/practice.js?v=2" defer></script><script defer src="town/film/player.js"></script>
+<script defer src="town/landing.js?v=town-walk-1"></script><script defer src="town/daily.js?v=1"></script></body></html>
