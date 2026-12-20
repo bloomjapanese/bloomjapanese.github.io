@@ -23,7 +23,6 @@
   replace('.theme-3 .field-note>.clay-charm','balance_scale');
   const school=rack('.theme-3 .theme-copy',['school_lunch','broom_dustpan','badminton']);
   q('.theme-3 .field-note').before(school);
-  q('#hiragana').append(art('pencil'));
   q('#kanji').append(art('writing_brush'));
   const phone=art('phone');phone.classList.add('story-card-badge');q('.dl-card.tall').append(phone);
   replace('.curriculum-set .chapter-prop.left>.clay-prop','headphones');
@@ -38,7 +37,7 @@
     home:[['.home-title',2],['.theme-card',2],['.preview-sheet',2],['.mission-entry',2],['.explore-section .section-title',2]],
     about:[['.chapter',2],['.paper',2],['.academic-note',2],['.letter-note',4],['.teaching-journey .section-title',2]],
     themes:[['.chapter',2],['.room-frame',4],['.field-note',2]],
-    curriculum:[['.chapter',2],['.dl-card',2],['.study-tabs>a',2],['#hiragana',2]],
+    curriculum:[['.chapter',2],['.dl-card',2],['.study-tabs>a',2]],
     gallery:[['.chapter',2],['.empty-frame',4],['.gallery-shelf',2],['#send-drawing',2],['.consent',2]]
   };
   const colors=['white','yellow','white','pink','white'];

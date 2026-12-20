@@ -18,7 +18,7 @@ function show({focus=false}={}){
   closeMenu();
   requestAnimationFrame(()=>{
     const target=anchor?document.getElementById(anchor):null;
-    if(target && current.contains(target)){target.scrollIntoView({block:'start'});if(focus){target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}}
+    if(target && current.contains(target)){target.scrollIntoView({block:'start'});if(focus){if(!target.matches('a')) target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}}
     else{window.scrollTo(0,0);if(focus)current.querySelector('h1')?.focus({preventScroll:true});}
   });
 }
