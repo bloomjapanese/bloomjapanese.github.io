@@ -43,6 +43,11 @@
 #play-town img { width:36px; height:36px; object-fit:contain }
 #play-town:hover { filter:brightness(1.04) drop-shadow(0 5px 4px #244d6b47) }
 .town-page :is(a,summary):focus-visible { outline:3px solid #265885; outline-offset:4px; border-radius:12px }
+.town-hero .town-invitation {
+  margin:.8rem auto 0; padding:0 1rem; color:#244d6b; text-wrap:balance;
+  font:400 clamp(1.05rem,1.6vw,1.2rem)/1.45 Jost,sans-serif;
+}
+.town-invitation strong { display:block; color:#1c365a; font:800 clamp(1.16rem,2.2vw,1.52rem)/1.3 Nunito,sans-serif; margin-bottom:.2rem }
 .town-hero small { display:block; margin:.6rem auto 0; padding:0 12px; font-size:1rem }
 .town-phrases,.town-guide { width:min(91%,1060px); margin:2rem auto 0 }
 .town-phrases h2 { display:flex; gap:18px; align-items:center; justify-content:center; margin-bottom:1.4rem; font:800 1.72rem/1.25 Nunito,sans-serif }
