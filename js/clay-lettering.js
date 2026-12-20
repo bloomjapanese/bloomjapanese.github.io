@@ -2,7 +2,7 @@
 (()=>{'use strict';
 const selectors='h1,h2,h3,h4,.btn,#navigation a,.menu-toggle,.theme-jump a span,.explore-directory strong,.study-tabs strong,.tab-action,.dl-card .cap,.sheet-label strong,.download-action,.archive-label,.eyebrow,.step,.footer-links a,.cookie-link,.yt-all,summary,.llist a,.kgrid .t,.kgrid .watch,.chapter p,.empty b,.empty-frame span,.start-strip strong,.mini-label';
 const skip='.cw-run,.clay-text-source,.home-title,.clay-wordmark,[aria-hidden="true"],.download-description,.download-audience,script,style';
-fetch('img/clay-type/manifest.json').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(map=>{
+fetch('img/clay-type/manifest.json?v=20261220-town').then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(map=>{
 const pending=new Set();
 const loader=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){const art=entry.target.querySelector('.cw-art');art.src=art.dataset.src;loader.unobserve(entry.target)}}),{rootMargin:'600px'});
 function enhance(){

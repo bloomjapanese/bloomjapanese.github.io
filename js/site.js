@@ -2,7 +2,7 @@
 const views = [...document.querySelectorAll('.view')];
 const menu = document.querySelector('.menu-toggle');
 const navigation = document.getElementById('navigation');
-const titles = {home:'Home',about:'About me',themes:'Themes',curriculum:'Curriculum',gallery:'Art gallery'};
+const titles = {home:'Home',about:'About me',themes:'Themes',curriculum:'Curriculum',gallery:'Art gallery',town:'3D Game'};
 function closeMenu(){ menu.setAttribute('aria-expanded','false'); navigation.classList.remove('is-open'); }
 menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));navigation.classList.toggle('is-open',open);});
 document.addEventListener('keydown',event=>{if(event.key==='Escape' && menu.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus();}});

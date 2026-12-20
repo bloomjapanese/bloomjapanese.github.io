@@ -1,0 +1,43 @@
+#town-entry{max-width:1130px;margin:clamp(20px,3.4vw,48px) auto;padding:0 clamp(16px,4vw,54px);scroll-margin-top:104px}
+#town-entry .town-invite{background:#fff9ed;display:grid;grid-template-columns:1.04fr 1fr;align-items:center;gap:clamp(24px,3.1vw,44px);border:4px solid #f9c9cc;padding:clamp(15px,2.2vw,30px);border-radius:38px;box-shadow:inset 0 3px 6px #fff,0 4px 0 #e2a6ae,0 12px 18px #91656a20}
+#town-entry .town-invite>img{width:100%;height:auto;border-radius:24px;box-shadow:0 5px 10px #705a5930;display:block}
+#town-entry h2{font-size:clamp(28px,3vw,40px);line-height:1.15;margin:0 0 10px;color:#1b365d;text-wrap:balance}
+#town-entry p{color:#243d61;line-height:1.45;margin:0 0 16px;font-size:1.04rem}
+#town-entry .town-kicker{letter-spacing:.13em;font-weight:900;font-size:.8rem;color:#9c3954;margin-bottom:7px}
+#town-entry a{margin:0;display:inline-flex;align-items:center;gap:10px}
+@media(max-width:760px){#town-entry .town-invite{grid-template-columns:1fr;gap:18px;border-radius:27px;padding:15px 15px 24px}#town-entry .town-invite>img{border-radius:15px}#town-entry .town-invite>div{text-align:center}#town-entry p{font-size:1rem}}
+
+
+.town-page{background:#ecf9f3;padding:clamp(16px,4vw,56px) clamp(15px,4vw,70px);color:#203957}
+.town-page[hidden]{display:none!important}
+.town-page .town-hero,.town-guide{max-width:1160px;margin:auto}
+.town-page .town-hero{border:4px solid #ffc8d1;border-radius:36px;box-shadow:0 6px 0 #e19ca4,0 11px 24px #95575b26,inset 0 3px 3px #fff;display:grid;align-items:center;grid-template-columns:4fr 5.2fr;gap:clamp(20px,3.6vw,46px);padding:clamp(18px,3vw,40px);background:#fff9ee}
+.town-hero img{border-radius:21px;width:100%;height:auto;box-shadow:0 5px 11px #47233822}
+.town-page h1,.town-page h2,.town-page h3{margin:0;color:#1c365a;letter-spacing:0;line-height:1.15;text-wrap:balance}
+.town-page .town-intro h1{font-size:clamp(2rem,3.9vw,3.25rem)}
+.town-page p{font-size:1.12rem;line-height:1.5;margin:1em 0}
+.town-page .town-kicker{color:#96354c;font:900 .875rem/1.25 Nunito,system-ui,sans-serif;letter-spacing:.12em;margin:0 0 .8em}
+.town-page small{display:block;margin-top:1rem;font-size:.93rem}
+.town-guide h2{font-size:clamp(1.8rem,3vw,2.375rem);text-align:center;margin:1.4em 0 .75em}
+.town-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:28px}
+.town-steps article{padding:22px 24px;border-radius:26px;background:#fff4c8;box-shadow:inset 1px 3px 5px #fff8,0 4px 0 #71523424}
+.town-steps article:nth-child(2){background:#ffdee7}.town-steps article:nth-child(3){background:#d5eeff}
+.town-page .town-steps h3{font-size:1.4rem;margin-bottom:.65em}
+.town-steps article p{margin:0;line-height:1.46;font-size:1.05rem}
+.town-steps [lang=ja]{font-size:1.14rem;font-weight:600}.town-steps [lang=ja-Latn]{color:#802541;font-weight:700}
+.town-page details{background:#fffcf6;border-radius:18px;margin-top:14px;padding:14px 22px}
+.town-page summary{cursor:pointer;font-size:1.07rem;font-weight:800}
+@media(max-width:840px){.town-page .town-hero,.town-steps{grid-template-columns:1fr}.town-hero img{grid-row:1}.town-page .town-intro{text-align:center}.town-page p{font-size:1rem}.town-page .town-hero{border-radius:26px;gap:17px}.town-steps{gap:13px}.town-page .town-intro p{margin:.6em 0 1em}}
+
+.nav-logo-town{width:calc(var(--nav-clay-cap) * 4.52);aspect-ratio:2094/464}
+.nav-logo-town img{width:103.73%!important;left:-1.86%;top:-28.4%}
+.site-demo #town-entry .town-kicker,.site-demo .town-page .town-kicker{font:600 1.1rem/1.4 Jost,sans-serif;letter-spacing:0;color:var(--ink);display:inline-block;background:#fff0b6;border-radius:1.5em;box-shadow:inset 0 2px 4px #fff9df,0 2px 0 #e4c889;padding:4px 15px;margin:0 0 14px}
+.site-demo .town-page h1,.site-demo #town-title,.site-demo .town-page h2,.site-demo .town-page h3{line-height:1.28;word-spacing:.025em}
+.site-demo .town-page p:not(.town-kicker),.site-demo #town-entry p:not(.town-kicker){font-weight:400;color:var(--body);line-height:1.55}
+.site-demo .town-page p[lang="ja-Latn"]{color:#813c55;font-weight:500}
+.town-page .town-steps h3{font-size:1.3rem}
+.site-demo .town-steps article p[lang=ja]{margin:.25em 0;font-weight:600}
+.town-page summary{font-size:1.08rem}
+@media(forced-colors:active){#navigation .nav-logo-town{display:none}#navigation .town-link .clay-text-source{position:static!important;width:auto!important;height:auto!important;clip-path:none!important}}
+
+@media(max-width:700px){.site-demo #navigation .nav-video:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - 5px)}}

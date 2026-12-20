@@ -9,7 +9,7 @@
   var loaded = false;
   var lastPage = '';
   var returnFocus = null;
-  var pageNames = {home:'Home', about:'About me', themes:'Themes', curriculum:'Curriculum', gallery:'Art gallery'};
+  var pageNames = {home:'Home', about:'About me', themes:'Themes', curriculum:'Curriculum', gallery:'Art gallery',town:'3D Game'};
   function readChoice() {
     try { var value = localStorage.getItem(key); return value === 'granted' || value === 'denied' ? value : null; }
     catch (_) { return null; }
