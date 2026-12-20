@@ -39,7 +39,7 @@ window.SITE = {
 <link rel="stylesheet" href="css/clay-library.css?v=20261215-1">
 <link rel="stylesheet" href="css/mobile-reading.css?v=20261215-1">
 <link rel="stylesheet" href="css/kana-videos.css?v=20261220-4">
-<link rel="stylesheet" href="town/entry.css">
+<link rel="stylesheet" href="town/entry.css?v=20261220-2">
 <link rel="stylesheet" href="css/practice.css?v=1">
 </head>
 <body class="chapter-demo site-demo">
@@ -178,22 +178,55 @@ window.SITE = {
 </div>
 <div class="view town-page" data-view="town" hidden>
  <section class="town-hero">
-  <div class="town-intro">
-   <p class="town-kicker mini-label">3D Game · Beta</p>
-   <h1 tabindex="-1">A day in Japanese</h1>
-   <p>Start at Hinata Station. Ask a local for directions, order your favourite sushi or take a turn behind the counter.</p>
-   <a class="btn pink" id="play-town" href="./town/">Play the game <span aria-hidden="true">→</span></a>
-   <small>Single player · No microphone needed</small>
+  <div class="town-plaza">
+   <img class="town-scene" src="town/plaza.jpg" width="1080" height="608" alt="Two people chatting by the clock tower at Hinata Station." loading="lazy">
+   <div class="town-sign">
+    <span>HINATA STATION · <span lang="ja">ひなた駅</span></span>
+    <h1 tabindex="-1">A day in Japanese</h1>
+   </div>
+   <div class="town-greeting">
+    <b lang="ja">こんにちは！</b>
+    <span lang="ja-Latn">Konnichiwa!</span> · Hello!
+   </div>
   </div>
-  <img src="town/plaza.jpg" width="1080" height="608" alt="The station plaza, with its pink monorail and golden clock tower" loading="lazy">
+  <a id="play-town" href="./town/"><img src="img/clay/clay_ui_play_button_pink.webp" width="36" height="36" alt="">Play the game</a>
+  <small>Single player · No microphone needed</small>
  </section>
- <section class="town-guide">
-  <h2>Try your first conversation</h2>
-  <div class="town-steps">
-   <article><h3>1. Find Misaki</h3><p>Open <b>Places</b> and choose <b>Talk to Misaki</b>. Your character will walk over to her.</p></article>
-   <article><h3>2. Ask the way</h3><p lang="ja"><ruby>雷門<rt>かみなりもん</rt></ruby>はどこですか？</p><p lang="ja-Latn">Kaminarimon wa doko desu ka?</p><p>Where’s Kaminarimon?</p></article>
-   <article><h3>3. Try a reply</h3><p>Choose a phrase, type in Japanese or tap <b>Speak</b>. Tap <b>Listen</b> to hear the reply again.</p></article>
+ <section class="town-phrases" aria-labelledby="town-phrases-title">
+  <h2 id="town-phrases-title">Japanese around town</h2>
+  <div class="town-stops">
+   <article>
+    <img src="img/clay-library/58_folded_map.webp" width="70" height="61" loading="lazy" alt="">
+    <h3>At the station</h3>
+    <p lang="ja"><ruby>雷門<rt>かみなりもん</rt></ruby>はどこですか？</p>
+    <p lang="ja-Latn">Kaminarimon wa doko desu ka?</p>
+    <p>Where’s Kaminarimon?</p>
+   </article>
+   <article>
+    <img src="img/clay-library/16_dango.webp" width="70" height="61" loading="lazy" alt="">
+    <h3>At the dango shop</h3>
+    <p lang="ja"><ruby>一本<rt>いっぽん</rt></ruby>ください。</p>
+    <p lang="ja-Latn">Ippon kudasai.</p>
+    <p>One skewer, please.</p>
+   </article>
+   <article>
+    <img src="img/clay-library/60_shopfront.webp" width="70" height="61" loading="lazy" alt="">
+    <h3>At the convenience store</h3>
+    <p lang="ja">いらっしゃいませ！</p>
+    <p lang="ja-Latn">Irasshaimase!</p>
+    <p>Welcome!</p>
+   </article>
   </div>
+ </section>
+ <section class="town-guide" aria-label="How to play">
+  <details>
+   <summary>Try your first conversation</summary>
+   <ol>
+    <li>Open <b>Places</b> and choose <b>Talk to Misaki</b>. Your character will walk over to her.</li>
+    <li>Ask Misaki how to get to Kaminarimon. Try the phrase on the station card above.</li>
+    <li>Choose a phrase, type in Japanese or tap <b>Speak</b>. Tap <b>Listen</b> to hear the reply again.</li>
+   </ol>
+  </details>
   <details><summary>Walking and looking around</summary><p>Tap the ground to walk, or use the on-screen pad. Drag to look around. On a keyboard, walk with WASD or the arrow keys and press Space to interact. Open <b>?</b> in the game to come back here.</p></details>
   <details><summary>Voice and privacy</summary><p>If you choose to speak, your browser may send audio to its speech recognition service. The game doesn’t save your voice or conversations. Visit memory is off by default. You can opt in or erase dates in the game’s help menu. It stores only the most recent visit date for each shop on this device.</p></details>
  </section>
