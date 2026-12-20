@@ -105,3 +105,17 @@
 @media(forced-colors:active){#navigation .nav-logo-town{display:none}#navigation .town-link .clay-text-source{position:static!important;width:auto!important;height:auto!important;clip-path:none!important}}
 
 @media(max-width:700px){.site-demo #navigation .nav-video:last-child{grid-column:1/-1;justify-self:center;width:calc(50% - 5px)}}
+
+.town-page .town-future{width:min(91%,1060px);margin:clamp(32px,5vw,66px) auto 0;text-align:center;background:#fffbf2;padding:clamp(24px,4vw,44px) clamp(12px,4vw,48px) 20px;border-radius:clamp(22px,4vw,42px);box-shadow:0 4px 0 #c4e2d4}
+.town-future .town-film-tag{display:inline-block;margin:0 auto 14px;border-radius:40px;padding:4px 18px;color:#773945;background:#ffdee1;font:600 1rem/1.4 Jost,sans-serif}
+.town-page #town-future-title{font:800 clamp(1.65rem,3.3vw,2.55rem)/1.16 Nunito,sans-serif;color:#1c365a}
+.town-future .town-film-message{margin:13px auto 23px;max-width:38em;font:400 clamp(1rem,1.7vw,1.19rem)/1.5 Jost,sans-serif;color:#263f61;text-wrap:pretty}
+.town-future .town-screen{position:relative;max-width:896px;margin:auto;border-radius:clamp(14px,2.3vw,26px);background:#172945;box-shadow:0 6px 15px #35447320;isolation:isolate}
+.town-screen video{width:100%;height:auto;aspect-ratio:16/9;display:block;background:#172945;border-radius:inherit}
+.town-screen .town-film-play:not([hidden]){position:absolute;inset:0;width:100%;height:100%;display:grid;place-items:center;cursor:pointer;background:transparent;border-radius:inherit;padding:0;border:none;box-shadow:none;transform:none}
+.town-film-play svg{box-sizing:content-box;padding:clamp(9px,1.5vw,19px);color:#733248;background:#ffbcc9;border:3px solid #fff6eb;border-radius:50%;box-shadow:inset 0 -4px 2px #e88698,inset 0 4px 4px #ffeff1,0 5px 14px #48202259}
+.town-film-play:hover svg{background:#ffd7df}
+.town-screen :is(button,video):focus-visible{outline:4px solid #315680;outline-offset:4px}
+.town-film-play[hidden]{display:none!important}
+.town-future .town-film-credit{margin:16px 0 0;font:500 .94rem/1.45 Jost,sans-serif;color:#556179}
+@media(max-width:500px){.town-future .town-film-message{margin:10px 7px 18px}.town-film-play svg{width:24px;height:24px}}

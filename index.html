@@ -39,7 +39,7 @@ window.SITE = {
 <link rel="stylesheet" href="css/clay-library.css?v=20261215-1">
 <link rel="stylesheet" href="css/mobile-reading.css?v=20261215-1">
 <link rel="stylesheet" href="css/kana-videos.css?v=20261220-4">
-<link rel="stylesheet" href="town/entry.css?v=20261220-2">
+<link rel="stylesheet" href="town/entry.css?v=film-1">
 <link rel="stylesheet" href="css/practice.css?v=1">
 </head>
 <body class="chapter-demo site-demo">
@@ -230,6 +230,24 @@ window.SITE = {
   <details><summary>Walking and looking around</summary><p>Tap the ground to walk, or use the on-screen pad. Drag to look around. On a keyboard, walk with WASD or the arrow keys and press Space to interact. Open <b>?</b> in the game to come back here.</p></details>
   <details><summary>Voice and privacy</summary><p>If you choose to speak, your browser may send audio to its speech recognition service. The game doesn’t save your voice or conversations. Visit memory is off by default. You can opt in or erase dates in the game’s help menu. It stores only the most recent visit date for each shop on this device.</p></details>
  </section>
+ <section class="town-future" aria-labelledby="town-future-title">
+  <p class="town-film-tag">In the future</p>
+  <h2 id="town-future-title">The town I dream of</h2>
+  <p class="town-film-message">I’d love to meet you at Hinata Station after work, grab sushi together and chat in Japanese. Here’s what I hope the game will look like one day.</p>
+  <div class="town-screen">
+   <video id="town-vision" aria-label="A day in the future at Hinata Station" controls playsinline preload="none" width="1280" height="720" poster="town/film/poster.jpg">
+    <source src="town/film/hinata.mp4" type="video/mp4">
+    <track kind="subtitles" srclang="en" label="English" src="town/film/en.vtt" default>
+    <track kind="subtitles" srclang="ja" label="日本語" src="town/film/ja.vtt">
+    <track kind="subtitles" srclang="ja-Latn" label="Rōmaji" src="town/film/romaji.vtt">
+    <a href="town/film/hinata.mp4">Watch the film</a>
+   </video>
+   <button class="town-film-play" type="button" aria-controls="town-vision" aria-label="Play the 30-second concept film" hidden>
+    <svg aria-hidden="true" viewBox="0 0 32 32" width="32" height="32"><path d="M10 6 Q10 3 13 5 L28 14 Q31 16 28 18 L13 27 Q10 29 10 26Z" fill="currentColor"/></svg>
+   </button>
+  </div>
+  <p class="town-film-credit">30-second concept film · Created with AI</p>
+ </section>
 </div>
 
 <div class="view practice-view" data-view="practice" hidden>
@@ -316,4 +334,5 @@ window.SITE = {
 <script src="js/consent.js?v=20261220-5" defer></script>
 <script src="js/enhancements.js?v=20261209-5" defer></script><script src="js/clay-story-v3.js?v=20261220-3" defer></script><script src="js/reading-and-controls.js?v=20261209-1" defer></script><script src="js/clay-lettering.js?v=20261220-town" defer></script><script src="js/clay-delight.js?v=20261210-2" defer></script><script src="js/clay-library.js?v=20261210-2" defer></script><script src="js/kana-data.js?v=1" defer></script>
 <script src="js/names.js?v=1" defer></script>
-<script src="js/practice.js?v=1" defer></script></body></html>
+<script src="js/practice.js?v=1" defer></script><script defer src="town/film/player.js"></script>
+</body></html>
