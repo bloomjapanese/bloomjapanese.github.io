@@ -21,3 +21,9 @@ Generation prompts and original image masters are retained in the private projec
 ## PDF detail previews (2026-12-09)
 
 `img/pdf-previews/` contains cropped first-page renders of the existing public Hiragana Chart and N5 Verbs Plain Form Quiz PDFs. Original teaching text and files are unchanged. Poppler rendering and lossless WebP encoding; no generated learning characters. Source files remain in `downloads/`.
+
+## Practice with Daisy
+
+- Japanese with Daisy created the garden scene in `img/practice-garden.jpg` with OpenAI image generation.
+- The 46 pronunciation clips in `audio/kana/` use Daisy’s authorized AI voice from the Japanese with Daisy lessons (Higgsfield).
+- Japanese with Daisy supplied the stroke paths and lesson timings in `js/kana-data.js`.

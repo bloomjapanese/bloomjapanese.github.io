@@ -2,7 +2,7 @@
 const views = [...document.querySelectorAll('.view')];
 const menu = document.querySelector('.menu-toggle');
 const navigation = document.getElementById('navigation');
-const titles = {home:'Home',about:'About me',themes:'Themes',curriculum:'Curriculum',gallery:'Art gallery',town:'3D Game'};
+const titles = {home:'Home',about:'About me',themes:'Themes',curriculum:'Curriculum',gallery:'Art gallery',town:'3D Game',practice:'Practice'};
 function closeMenu(){ menu.setAttribute('aria-expanded','false'); navigation.classList.remove('is-open'); }
 menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));navigation.classList.toggle('is-open',open);});
 document.addEventListener('keydown',event=>{if(event.key==='Escape' && menu.getAttribute('aria-expanded')==='true'){closeMenu();menu.focus();}});
@@ -17,6 +17,7 @@ function show({focus=false}={}){
   document.title=`${titles[name]} · Japanese with Daisy`;
   closeMenu();
   requestAnimationFrame(()=>{
+    if(name==='practice')return;
     const target=anchor?document.getElementById(anchor):null;
     if(target && current.contains(target)){target.scrollIntoView({block:'start'});if(focus){if(!target.matches('a')) target.setAttribute('tabindex','-1');target.focus({preventScroll:true});}}
     else{window.scrollTo(0,0);if(focus)current.querySelector('h1')?.focus({preventScroll:true});}

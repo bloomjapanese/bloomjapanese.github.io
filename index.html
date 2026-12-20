@@ -40,6 +40,7 @@ window.SITE = {
 <link rel="stylesheet" href="css/mobile-reading.css?v=20261215-1">
 <link rel="stylesheet" href="css/kana-videos.css?v=20261220-4">
 <link rel="stylesheet" href="town/entry.css">
+<link rel="stylesheet" href="css/practice.css?v=1">
 </head>
 <body class="chapter-demo site-demo">
 <a class="skip" href="#main-content">Skip to content</a>
@@ -58,6 +59,12 @@ window.SITE = {
     </div>
   </div>
 </section>
+<div class="pr-entry wrap"><h2>Practice with Daisy</h2><nav class="practice-nav" aria-label="Practice activities">
+      <a href="#practice/name"><img src="img/clay-library/30_flower_stamp.webp" alt="">Name card</a>
+      <a href="#practice/kana"><img src="img/clay-story/pencil.webp" alt="">Kana chart</a>
+      <a href="#practice/quiz"><img src="img/clay-library/47_puzzle_pair.webp" alt="">Level check</a>
+      <a href="#practice/garden"><img src="img/clay-story/seedlings.webp" alt="">My garden</a>
+    </nav></div>
 <section class="home-themes"><div class="wrap"><div class="section-title"><span></span><h2>Three themes to explore</h2><span></span></div><nav class="theme-jump" aria-label="Jump to a theme">
 <a class="clay-material" href="#home/home-theme-1"><b aria-hidden="true">01</b><span>Learn Japanese</span></a>
 <a class="clay-material" href="#home/home-theme-2"><b aria-hidden="true">02</b><span>Culture &amp; life</span></a>
@@ -82,6 +89,12 @@ window.SITE = {
   <div class="chapter-set curriculum-set"><div class="chapter-prop left"><img class="clay-prop " src="img/clay/clay_study_open_book.webp" alt="" loading="lazy" width="640" height="640" decoding="async"></div><header class="chapter"><span class="eyebrow">LEARN WITH DAISY</span><h1 tabindex="-1">Learn at your own pace</h1><p>Lesson curriculum <span class="separator">·</span> <span lang="ja">いっしょに学んでいくこと</span></p></header><div class="chapter-prop right"><img class="clay-prop " src="img/clay/clay_study_open_book.webp" alt="" loading="lazy" width="640" height="640" decoding="async"></div></div><section class="curriculum-content">
     <div class="wrap">
 
+      <div class="pr-entry"><h2>Practice with Daisy</h2><nav class="practice-nav" aria-label="Practice activities">
+      <a href="#practice/name"><img src="img/clay-library/30_flower_stamp.webp" alt="">Name card</a>
+      <a href="#practice/kana"><img src="img/clay-story/pencil.webp" alt="">Kana chart</a>
+      <a href="#practice/quiz"><img src="img/clay-library/47_puzzle_pair.webp" alt="">Level check</a>
+      <a href="#practice/garden"><img src="img/clay-story/seedlings.webp" alt="">My garden</a>
+    </nav></div>
       <div class="dl dl-top" id="downloads">
         <div class="section-title"><span></span><h2>Free downloads <small lang="ja">無料ダウンロード</small></h2><span></span></div>
         <p class="sub">Kana charts, a phone wallpaper and vocabulary quizzes. Free to download and print.</p>
@@ -186,7 +199,79 @@ window.SITE = {
  </section>
 </div>
 
-</main><footer><div class="wrap"><a class="brand clay-wordmark" href="#home"><img src="img/brand/jwd-clay-navy.webp" alt="Japanese with Daisy" width="1600" height="206" loading="lazy" decoding="async"></a><div class="footer-message"><p>At Japanese with Daisy, we want to help you discover the world through Japanese, and bloom as only you can.</p><p class="footer-motto">Learn Japanese. Cultivate Your Mind.<br><em>Bloom as Only You Can.</em></p></div><div class="footer-links"><a href="#curriculum/downloads">Free PDFs</a><a href="#gallery">Art gallery</a><button type="button" class="cookie-link" id="cookieSettings">Cookie settings</button></div></div></footer><script src="js/site.js?v=20261220-town" defer></script><div class="cookie-banner" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" aria-describedby="cookieText" hidden>
+<div class="view practice-view" data-view="practice" hidden>
+  <div class="practice-wrap">
+    <nav class="practice-nav" aria-label="Practice activities">
+      <a href="#practice/name"><img src="img/clay-library/30_flower_stamp.webp" alt="">Name card</a>
+      <a href="#practice/kana"><img src="img/clay-story/pencil.webp" alt="">Kana chart</a>
+      <a href="#practice/quiz"><img src="img/clay-library/47_puzzle_pair.webp" alt="">Level check</a>
+      <a href="#practice/garden"><img src="img/clay-story/seedlings.webp" alt="">My garden</a>
+    </nav>
+    <div class="pr-pane" data-tool="name" hidden>
+      <h1 tabindex="-1">Your name in katakana</h1>
+      <p class="pr-intro">How would you introduce yourself in Japanese?</p>
+      <div class="pr-pair">
+        <div class="pr-box pr-form">
+          <label for="pr-latin">Your name in English</label>
+          <input type="text" id="pr-latin" maxlength="40" placeholder="Emily" autocomplete="off" spellcheck="false" dir="ltr">
+          <label for="pr-jp">Your name in katakana</label>
+          <input id="pr-jp" maxlength="44" lang="ja" placeholder="エミリー" autocomplete="off" spellcheck="false">
+          <p id="pr-hint" role="status">Names can sound different. Edit the katakana to match how you say yours.</p>
+          <fieldset><legend>Choose a design</legend>
+            <div class="pr-row" id="pr-design">
+              <button aria-pressed="true">Sakura</button><button aria-pressed="false">Fuji</button><button aria-pressed="false">Daisy</button>
+            </div>
+          </fieldset>
+        </div>
+        <div class="pr-output">
+          <canvas id="pr-canvas" width="1440" height="900" role="img" aria-label="Katakana name card"></canvas>
+          <button class="pr-primary" id="pr-save" disabled>Save my card ↓</button>
+          <p class="pr-small">PNG · Your name stays on this device.</p>
+          <a class="pr-text" href="#practice/katakana">Learn to write katakana →</a>
+        </div>
+      </div>
+    </div>
+    <div class="pr-pane" data-tool="kana" hidden>
+      <h1 tabindex="-1">Hiragana &amp; katakana</h1>
+      <p class="pr-intro">Choose a character to hear me say it and see how to write it.</p>
+      <div class="pr-row pr-switch">
+        <a href="#practice/kana">Hiragana</a><a href="#practice/katakana">Katakana</a>
+        <label><input type="checkbox" id="pr-romaji" checked> Romaji</label>
+      </div>
+      <div class="pr-lesson">
+        <div class="pr-grid" id="pr-letters" role="group" aria-label="Choose a character"></div>
+        <div class="pr-box pr-demo">
+          <div class="pr-row pr-move"><button id="pr-prev" aria-label="Previous character">←</button><strong id="pr-reading"></strong><button id="pr-next" aria-label="Next character">→</button></div>
+          <svg viewBox="-42 -42 584 584" id="pr-strokes" role="img"></svg>
+          <div class="pr-row"><button id="pr-sound">Listen</button><button id="pr-replay">Replay strokes</button></div>
+          <div id="pr-audio-msg" role="status"></div>
+          <button id="pr-learned" class="pr-primary" aria-pressed="false">I know this one</button>
+          <a id="pr-video" class="pr-text" target="_blank" rel="noopener"></a>
+        </div>
+      </div>
+      <div class="pr-row pr-foot"><a class="pr-text" id="pr-sheet" download>Download the chart ↓</a><a class="pr-text" href="#practice/garden">See my garden →</a></div>
+    </div>
+    <div class="pr-pane" data-tool="quiz" hidden>
+      <h1 tabindex="-1">Where should I start?</h1>
+      <p class="pr-intro">Try ten questions to find a lesson that fits you. It’s fine to skip one.</p>
+      <div class="pr-box pr-quiz" id="pr-quiz"></div>
+    </div>
+    <div class="pr-pane" data-tool="garden" hidden>
+      <h1 tabindex="-1">My Japanese garden</h1>
+      <p class="pr-intro" id="pr-total" aria-live="polite"></p>
+      <div class="pr-scene" aria-hidden="true"><div id="pr-blooms"></div></div>
+      <div id="pr-beds" class="pr-beds"></div>
+      <div class="pr-box pr-log">
+        <p id="pr-log-note"></p>
+        <div id="pr-log" class="pr-grid" role="group" aria-label="Characters I know"></div>
+        <a class="pr-text" id="pr-study"></a>
+      </div>
+    </div>
+    <p class="pr-small" id="pr-storage" hidden></p>
+    <div class="pr-end"><a href="#curriculum" class="pr-text">← Back to the curriculum</a></div>
+  </div>
+</div>
+</main><footer><div class="wrap"><a class="brand clay-wordmark" href="#home"><img src="img/brand/jwd-clay-navy.webp" alt="Japanese with Daisy" width="1600" height="206" loading="lazy" decoding="async"></a><div class="footer-message"><p>At Japanese with Daisy, we want to help you discover the world through Japanese, and bloom as only you can.</p><p class="footer-motto">Learn Japanese. Cultivate Your Mind.<br><em>Bloom as Only You Can.</em></p></div><div class="footer-links"><a href="#practice/kana">Practice</a><a href="#curriculum/downloads">Free PDFs</a><a href="#gallery">Art gallery</a><button type="button" class="cookie-link" id="cookieSettings">Cookie settings</button></div></div></footer><script src="js/site.js?v=20261220-5" defer></script><div class="cookie-banner" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" aria-describedby="cookieText" hidden>
   <b id="cookieTitle">Cookies 🍪</b>
   <p id="cookieText">With your OK, this site uses Google Analytics cookies to count visits and see which pages are read, so Daisy can make the lessons better. Analytics stays off unless you click “Accept”.</p>
   <p class="ja" lang="ja">同意いただいた場合のみ、Google Analytics のクッキーで訪問数や読まれたページを集計します。「Accept」を押すまではアクセス解析を行いません。</p>
@@ -195,5 +280,7 @@ window.SITE = {
     <button type="button" class="btn ivory no" id="cookieReject">Reject</button>
   </div>
 </div>
-<script src="js/consent.js?v=20261220-town" defer></script>
-<script src="js/enhancements.js?v=20261209-5" defer></script><script src="js/clay-story-v3.js?v=20261220-3" defer></script><script src="js/reading-and-controls.js?v=20261209-1" defer></script><script src="js/clay-lettering.js?v=20261220-town" defer></script><script src="js/clay-delight.js?v=20261210-2" defer></script><script src="js/clay-library.js?v=20261210-2" defer></script></body></html>
+<script src="js/consent.js?v=20261220-5" defer></script>
+<script src="js/enhancements.js?v=20261209-5" defer></script><script src="js/clay-story-v3.js?v=20261220-3" defer></script><script src="js/reading-and-controls.js?v=20261209-1" defer></script><script src="js/clay-lettering.js?v=20261220-town" defer></script><script src="js/clay-delight.js?v=20261210-2" defer></script><script src="js/clay-library.js?v=20261210-2" defer></script><script src="js/kana-data.js?v=1" defer></script>
+<script src="js/names.js?v=1" defer></script>
+<script src="js/practice.js?v=1" defer></script></body></html>
