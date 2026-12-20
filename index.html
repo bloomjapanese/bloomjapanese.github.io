@@ -39,7 +39,7 @@ window.SITE = {
 <link rel="stylesheet" href="css/clay-library.css?v=20261215-1">
 <link rel="stylesheet" href="css/mobile-reading.css?v=20261215-1">
 <link rel="stylesheet" href="css/kana-videos.css?v=20261220-4">
-<link rel="stylesheet" href="town/entry.css?v=town-intro-1">
+<link rel="stylesheet" href="town/entry.css?v=town-walk-1">
 <link rel="stylesheet" href="css/practice.css?v=1">
 </head>
 <body class="chapter-demo site-demo">
@@ -179,44 +179,94 @@ window.SITE = {
 <div class="view town-page" data-view="town" hidden>
  <section class="town-hero">
   <div class="town-plaza">
-   <img class="town-scene" src="town/plaza.jpg" width="1080" height="608" alt="Two people chatting by the clock tower at Hinata Station." loading="lazy">
+   <div class="town-scene">
+    <div class="town-landscape">
+     <img class="town-backdrop" src="town/station.webp" width="1440" height="810" alt="Two people chatting by the clock tower at Hinata Station." loading="lazy">
+     <div class="town-track" aria-hidden="true"><img src="town/train.webp" width="1440" height="150" alt="" loading="lazy"></div>
+    </div>
+   </div>
+   <button class="town-motion" type="button" aria-label="Pause train and greetings">
+    <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="pause" d="M5 3h5v18H5zm9 0h5v18h-5z"/><path class="resume" d="M6 3v18l14-9z"/></svg>
+   </button>
    <div class="town-sign">
     <span>HINATA STATION · <span lang="ja">ひなた駅</span></span>
     <h1 tabindex="-1">A day in Japanese</h1>
    </div>
    <div class="town-greeting">
     <b lang="ja">こんにちは！</b>
-    <span lang="ja-Latn">Konnichiwa!</span> · Hello!
+    <span lang="ja-Latn">Konnichiwa!</span> · <span class="town-english">Hello!</span>
    </div>
   </div>
   <a id="play-town" href="./town/" aria-describedby="town-invitation"><img src="img/clay/clay_ui_play_button_pink.webp" width="36" height="36" alt="">Play the game</a>
   <p class="town-invitation" id="town-invitation"><strong>Practice speaking Japanese as you explore Hinata Town.</strong> Ask Misaki for directions or order a skewer of dango.</p>
   <small>Single player · No microphone needed</small>
+  <a class="town-map-jump" href="#town/town-map"><img src="img/clay-library/58_folded_map.webp" alt="" width="32" height="28">Choose a place on the map <span aria-hidden="true">↓</span></a>
  </section>
  <section class="town-phrases" aria-labelledby="town-phrases-title">
   <h2 id="town-phrases-title">Japanese around town</h2>
+  <p class="town-listening-tip">Tap a card to hear Daisy say it one beat at a time.</p>
   <div class="town-stops">
-   <article>
+   <button type="button" data-phrase="station">
     <img src="img/clay-library/58_folded_map.webp" width="70" height="61" loading="lazy" alt="">
-    <h3>At the station</h3>
-    <p lang="ja"><ruby>雷門<rt>かみなりもん</rt></ruby>はどこですか？</p>
-    <p lang="ja-Latn">Kaminarimon wa doko desu ka?</p>
-    <p>Where’s Kaminarimon?</p>
-   </article>
-   <article>
+    <span class="town-place">At the station</span>
+    <span lang="ja"><ruby>雷門<rt>かみなりもん</rt></ruby>はどこですか？</span>
+    <span lang="ja-Latn">Kaminarimon wa doko desu ka?</span>
+    <span>Where’s Kaminarimon?</span>
+    <span class="town-listen">
+     <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M2 9h4l5-4v14l-5-4H2Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15 8q4 4 0 8M18 5q7 7 0 14"/></svg>
+     <span>Listen</span>
+    </span>
+   </button>
+   <button type="button" data-phrase="dango">
     <img src="img/clay-library/16_dango.webp" width="70" height="61" loading="lazy" alt="">
-    <h3>At the dango shop</h3>
-    <p lang="ja"><ruby>一本<rt>いっぽん</rt></ruby>ください。</p>
-    <p lang="ja-Latn">Ippon kudasai.</p>
-    <p>One skewer, please.</p>
-   </article>
-   <article>
+    <span class="town-place">At the dango shop</span>
+    <span lang="ja"><ruby>一本<rt>いっぽん</rt></ruby>ください。</span>
+    <span lang="ja-Latn">Ippon kudasai.</span>
+    <span>One skewer, please.</span>
+    <span class="town-listen">
+     <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M2 9h4l5-4v14l-5-4H2Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15 8q4 4 0 8M18 5q7 7 0 14"/></svg>
+     <span>Listen</span>
+    </span>
+   </button>
+   <button type="button" data-phrase="store">
     <img src="img/clay-library/60_shopfront.webp" width="70" height="61" loading="lazy" alt="">
-    <h3>At the convenience store</h3>
-    <p lang="ja">いらっしゃいませ！</p>
-    <p lang="ja-Latn">Irasshaimase!</p>
-    <p>Welcome!</p>
-   </article>
+    <span class="town-place">At the convenience store</span>
+    <span lang="ja">いらっしゃいませ！</span>
+    <span lang="ja-Latn">Irasshaimase!</span>
+    <span>Welcome!</span>
+    <span class="town-listen">
+     <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path d="M2 9h4l5-4v14l-5-4H2Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M15 8q4 4 0 8M18 5q7 7 0 14"/></svg>
+     <span>Listen</span>
+    </span>
+   </button>
+  </div>
+  <p class="town-audio-message" role="status"></p>
+ </section>
+ <section class="town-map" id="town-map" aria-labelledby="town-map-title" tabindex="-1">
+  <h2 id="town-map-title">Where would you like to go?</h2>
+  <p>Pick a number or a place below. Your character will walk there when the game opens.</p>
+  <div class="town-itinerary">
+   <div class="town-pins">
+    <img src="town/map.webp" alt="Hinata Station, the shopping street and the shops around the plaza" width="1440" height="1080" loading="lazy">
+    <a href="./town/?walk=person" data-stop="person" style="left:53%;top:36%" aria-label="1. Talk to Misaki"><span>1</span></a>
+    <a href="./town/?walk=dango" data-stop="dango" style="left:53%;top:75%" aria-label="2. Dango shop"><span>2</span></a>
+    <a href="./town/?walk=shop" data-stop="shop" style="left:71%;top:24%" aria-label="3. Convenience store"><span>3</span></a>
+    <a href="./town/?walk=sushi" data-stop="sushi" style="left:71.5%;top:57%" aria-label="4. Conveyor belt sushi"><span>4</span></a>
+    <a href="./town/?walk=dining" data-stop="dining" style="left:29.5%;top:24%" aria-label="5. Hinata Diner"><span>5</span></a>
+    <a href="./town/?walk=market" data-stop="market" style="left:87.5%;top:24%" aria-label="6. Supermarket"><span>6</span></a>
+    <a href="./town/?walk=school" data-stop="school" style="left:29.5%;top:57%" aria-label="7. School"><span>7</span></a>
+    <a href="./town/?walk=cinema" data-stop="cinema" style="left:12.5%;top:57%" aria-label="8. Cinema"><span>8</span></a>
+   </div>
+   <nav class="town-key" aria-label="Places in town">
+    <a href="./town/?walk=person" data-stop="person"><span>1</span><span><b lang="ja">みさき</b>Talk to Misaki</span></a>
+    <a href="./town/?walk=dango" data-stop="dango"><span>2</span><span><b lang="ja">お団子屋さん</b>Dango shop</span></a>
+    <a href="./town/?walk=shop" data-stop="shop"><span>3</span><span><b lang="ja">コンビニ</b>Convenience store</span></a>
+    <a href="./town/?walk=sushi" data-stop="sushi"><span>4</span><span><b lang="ja">回転寿司</b>Conveyor belt sushi</span></a>
+    <a href="./town/?walk=dining" data-stop="dining"><span>5</span><span><b lang="ja">ひなた食堂</b>Hinata Diner</span></a>
+    <a href="./town/?walk=market" data-stop="market"><span>6</span><span><b lang="ja">スーパー</b>Supermarket</span></a>
+    <a href="./town/?walk=school" data-stop="school"><span>7</span><span><b lang="ja">学校</b>School</span></a>
+    <a href="./town/?walk=cinema" data-stop="cinema"><span>8</span><span><b lang="ja">映画館</b>Cinema</span></a>
+   </nav>
   </div>
  </section>
  <section class="town-guide" aria-label="How to play">
@@ -336,4 +386,4 @@ window.SITE = {
 <script src="js/enhancements.js?v=20261209-5" defer></script><script src="js/clay-story-v3.js?v=20261220-3" defer></script><script src="js/reading-and-controls.js?v=20261209-1" defer></script><script src="js/clay-lettering.js?v=20261220-town" defer></script><script src="js/clay-delight.js?v=20261210-2" defer></script><script src="js/clay-library.js?v=20261210-2" defer></script><script src="js/kana-data.js?v=1" defer></script>
 <script src="js/names.js?v=1" defer></script>
 <script src="js/practice.js?v=1" defer></script><script defer src="town/film/player.js"></script>
-</body></html>
+<script defer src="town/landing.js?v=town-walk-1"></script></body></html>

@@ -27,3 +27,8 @@ Generation prompts and original image masters are retained in the private projec
 - Japanese with Daisy created the garden scene in `img/practice-garden.jpg` with OpenAI image generation.
 - The 46 pronunciation clips in `audio/kana/` use Daisy’s authorized AI voice from the Japanese with Daisy lessons (Higgsfield).
 - Japanese with Daisy supplied the stroke paths and lesson timings in `js/kana-data.js`.
+
+## Hinata Station
+
+- The station, monorail and overhead map in `town/` are renders of the original Japanese with Daisy game. The track mask comes from the scene’s depth data.
+- The three listening exercises in `town/voice/` combine individual kana from Daisy’s Japanese lesson recordings (Higgsfield). Each highlighted beat follows the audio. The small っ marks a pause.
