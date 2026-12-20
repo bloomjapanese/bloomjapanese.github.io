@@ -37,17 +37,19 @@ function lessonCard(n,title,chars,vid){
   if(vid)b.setAttribute("aria-label",`Watch Lesson ${n}: ${title} on YouTube`);
   return b;
 }
-const H=[["Lesson 0","Japanese writing systems",null,null],["Lesson 1","あいうえお かきくけこ","JfgUPIasRIg","Write Hiragana neatly! a i u e o + ka ki ku ke ko | Lesson 1"],["Lesson 2","さしすせそ たちつてと","AOp8nU3X8AQ","Write Hiragana neatly: sa shi su se so + ta chi tsu te to | Beginner Lesson 2"],["Lesson 3","なにぬねの はひふへほ","jFhKyQR3a3E","Write Hiragana neatly: na ni nu ne no + ha hi hu he ho | Lesson 3"],["Lesson 4","まみむめも やゆよ","rmUhqADofg0","Write Hiragana neatly: ma mi mu me mo + ya yu yo | Lesson 4"],["Lesson 5","らりるれろ わをん","febcbI9s0kg","Write Hiragana neatly: ra ri ru re ro + wa o n | Lesson 5"],["Extra","が ぱ きゃ","",null]];
-const KA=[["Lesson 1","アイウエオ カキクケコ","qcavg5xeGsY","Katakana Lesson 1 | a i u e o + ka ki ku ke ko"],["Lesson 2","サシスセソ タチツテト","L44q_E7rVeQ","Katakana Lesson 2 | sa shi su se so + ta chi tsu te to"],["Lesson 3","ナニヌネノ ハヒフヘホ","3b0gpmNkVCo","Katakana Lesson 3 | na ni nu ne no + ha hi fu he ho"],["Lesson 4","マミムメモ ヤユヨ","UaQDv0sHjUQ","Katakana Lesson 4 | ma mi mu me mo + ya yu yo"],["Lesson 5","ラリルレロ ワヲン","H8GJ1EDC02w","Katakana Lesson 5 | ra ri ru re ro + wa wo n"],["Extra","ガ パ キャ ッ","",null]];
-function lessonRow([n,chars,vid,title]){
-  const li=document.createElement("li");
-  li.innerHTML=`<span class="n"></span><span class="k" lang="ja"></span>`;
-  li.querySelector(".n").textContent=n;li.querySelector(".k").textContent=chars;if(/^[A-Za-z]/.test(chars)){li.querySelector(".k").classList.add("en");li.querySelector(".k").removeAttribute("lang");}
-  if(vid){const a=document.createElement("a");a.href=YT(vid);a.target="_blank";a.rel="noopener";a.textContent=title;li.appendChild(a);}
-  else{const sp=document.createElement("span");sp.className="soon";sp.textContent=n==="Extra"?"Extra sounds: Coming Soon":"Coming Soon";li.appendChild(sp);}
-  return li;
+// Keep the scheduled lesson inactive until its YouTube release, even in an open tab.
+const scheduledLesson=document.querySelector(".kana-video[data-href]");
+if(scheduledLesson){
+  const notice=scheduledLesson.querySelector("time");
+  const remaining=Date.parse(notice.dateTime)-Date.now();
+  function enableLesson(){
+    scheduledLesson.href=scheduledLesson.dataset.href;
+    scheduledLesson.removeAttribute("data-href");
+    notice.remove();
+  }
+  if(remaining>0) setTimeout(enableLesson,remaining);
+  else enableLesson();
 }
-[["hlist",H],["kalist",KA]].forEach(([id,list])=>{const ol=document.getElementById(id);list.forEach(l=>ol.appendChild(lessonRow(l)));});
 const L=[["Basic Kanji & Building Blocks","口日目田門人","IMU-MBGbzhM"],["Days & Weekdays","月火水木金土","kr9j_BTN2dE"],["Time Expressions","年今毎時間分半午前後"],["People, Family & Identity","男女子父母友名何私"],["School & Learning","先生学校本語文字"],["Positions","上下中外左右"],["Countries, Nature & Weather","王国山川天気雨"],["Movement & Transportation","行来帰入出乗車駅"],["Communication & Language","見聞話読書言"],["Daily Life & Activities","食飲買休会立電"],["Size, Quantity & Qualities","大小高安長多少新古"]];
 [["kgrid",L]].forEach(([id,list])=>{const g=document.getElementById(id);list.forEach((l,i)=>g.appendChild(lessonCard(i+1,l[0],l[1],l[2])));});
 
