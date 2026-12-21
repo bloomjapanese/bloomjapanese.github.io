@@ -385,6 +385,27 @@ body.atBooth #panel.ordering #phrase [lang=ja-Latn]{font-size:12px}
 #rideTitle [lang=en]{color:white}
 #rideTitle [lang=ja-Latn]{color:#ffe49e}
 
+#scanBill,#meal #scanSound{position:absolute;bottom:max(3%,env(safe-area-inset-bottom));background:#183c32ef;color:#fff;border-radius:18px;box-shadow:0 4px 15px #29131320}
+#scanBill{left:3%;display:flex;padding:9px 15px;gap:13px;align-items:center;line-height:1.18;font-variant-numeric:tabular-nums}
+#scanBill>div{display:grid;text-align:center;font-size:14px}
+#scanBill strong{font-size:23px;color:#ffdf86}
+#scanBill>span{font-size:15px;font-weight:600;padding-left:11px;border-left:1px solid #ffffff55}
+#meal #scanSound{right:3%;padding:9px 16px;min-width:88px;font-size:14px}
+#meal #scanSound[aria-pressed=false]{background:#344457eb}
+#meal #scanBill [lang=ja-Latn],#meal #scanSound [lang=ja-Latn]{color:#fbe5b7}
+#meal.scanning [lang=en]{color:inherit}
+@media(max-width:600px),(max-height:500px){
+ #scanBill,#meal #scanSound{padding:5px 9px;border-radius:14px}
+ #scanBill{gap:8px}
+ #scanBill>div,#scanBill>span,#meal #scanSound{font-size:12px}
+ #scanBill strong{font-size:18px}
+ #scanBill>span{padding-left:7px}
+ #meal.scanning #dish{max-width:46%}
+}
+@media(max-height:400px) and (orientation:landscape){
+ #meal.scanning #dish{max-width:30%}
+}
+
 </style><link rel="stylesheet" href="daily.css?v=1"><body data-mission-game><div id="ui"><div id="head">
 <button id="loc" title="行き先を選ぶ（M） · Places (M)" class="pill"><i class="flower"></i><span id="place">駅前広場<span lang="en">Station Plaza</span></span>⌄</button>
 <button id="townMap"><span lang="ja">行き先</span><span lang="en">Places</span></button><button id="guide" title="目的地まで自動で歩く · Walk to destination"><span id="arrow">↑</span><span id="target">コンビニへ<span lang="en">Store</span></span><span id="distance"></span></button>
@@ -398,7 +419,7 @@ body.atBooth #panel.ordering #phrase [lang=ja-Latn]{font-size:12px}
 <div id="consent" hidden>話すたびにマイクを押してください。ブラウザの音声認識サービスに声が送られる場合があります。ゲームには音声や会話を保存しません。<span lang="en">Tap the mic for each turn. Your browser may send audio to a speech service. The game doesn’t save audio or chats.</span><div class="vbar"><button id="startVoice"><span lang="ja">マイクを使う</span><span lang="en">Use mic</span></button><button id="dismiss"><span lang="ja">閉じる</span><span lang="en">Close</span></button></div></div>
 <form id="typed" hidden><input id="spoken" lang="ja" placeholder="日本語で入力 · Type in Japanese" aria-label="日本語で入力 · Type in Japanese" maxlength="160" autocomplete="off" autocapitalize="off" spellcheck="false"><button><span lang="ja">送る</span><span lang="en">Send</span></button></form></div>
 <div id="bill" hidden></div><div id="items" hidden></div><div id="phrase" hidden></div><div id="choices"></div></div><button id="action" hidden></button><div id="tips"></div></div></div>
-<div id="cinemaUI" hidden><button id="skipFilm">終了 <span lang="en">Exit</span></button><div id="subtitle"></div><div id="filmProgress"></div></div><div id="meal" hidden><div id="dish"></div><button id="exitMeal"></button><button id="bite"></button><details id="biteVoice" hidden><summary>話す · Speak</summary></details></div><script src="daily.js?v=1"></script><script src="hinata-fe7b8978da61.js"></script></body></html>
+<div id="cinemaUI" hidden><button id="skipFilm">終了 <span lang="en">Exit</span></button><div id="subtitle"></div><div id="filmProgress"></div></div><div id="meal" hidden><div id="dish"></div><button id="exitMeal"></button><button id="bite"></button><details id="biteVoice" hidden><summary>話す · Speak</summary></details></div><script src="daily.js?v=1"></script><script src="hinata-d65ca5741067.js"></script></body></html>
 <!-- Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
