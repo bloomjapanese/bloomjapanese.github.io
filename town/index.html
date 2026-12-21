@@ -406,6 +406,62 @@ body.atBooth #panel.ordering #phrase [lang=ja-Latn]{font-size:12px}
  #meal.scanning #dish{max-width:30%}
 }
 
+#desk{position:fixed;inset:0;z-index:25;touch-action:none;cursor:grab;background:linear-gradient(#47240626,transparent 20%,transparent 78%,#54240940);--d:clamp(8px,2vw,24px);--bottom:max(var(--d),env(safe-area-inset-bottom))}
+#desk:active{cursor:grabbing}
+#desk>button,#tillStatus,#deskTotal{position:absolute;display:grid;justify-items:center;align-items:center;gap:1px;border-radius:19px;padding:9px 17px;background:#fff9ed;color:#203952;line-height:1.25;font-size:16px;text-align:center;box-shadow:0 4px 15px #3a251729}
+#desk>div{pointer-events:none}
+#desk [lang=en],#desk [lang=ja-Latn]{display:block;color:inherit;font-size:13px}
+#desk [lang=ja-Latn]{color:#a33147}
+#desk #leaveDesk,#desk #deskSound{background:#203952f0;color:#fff}
+#desk #leaveDesk [lang=ja-Latn],#desk #deskSound [lang=ja-Latn]{color:#ffdfa0}
+#tillStatus,#desk #leaveDesk{top:max(var(--d),env(safe-area-inset-top))}
+#tillStatus{left:var(--d);max-width:34%}
+#tillProgress{background:#20684e;color:white;border-radius:9px;padding:1px 12px;font-size:14px;margin-top:5px}
+#desk #leaveDesk,#deskTotal{right:var(--d)}
+#desk #deskSound,#deskTotal,#desk #deskDo{bottom:var(--bottom)}
+#desk #deskSound{left:var(--d)}
+#desk #deskDo{left:50%;translate:-50% 0;background:#ffdb60;min-width:min(38%,212px);border-bottom:4px solid #efa73d;font-size:18px}
+#desk #deskDo:disabled{opacity:.76;cursor:default;transform:none}
+#deskTotal strong{font-size:21px;line-height:1.1;color:#156046}
+#tillTarget,#tillTrace{position:absolute;pointer-events:none;transform-origin:0 center}
+#tillTarget{translate:-50% -50%;width:var(--ring);height:var(--ring);border:3px dashed #ffefae;border-radius:50%;box-shadow:0 0 5px #cc781e,inset 0 0 5px #cc781e}
+#tillTrace{height:4px;background:#fff4bf;filter:drop-shadow(0 2px 2px #a55111);border-radius:5px}
+#tillTrace b{position:absolute;top:-5px;right:0;border-top:4px solid #fff4bf;border-right:4px solid #fff4bf;width:14px;height:14px;transform:rotate(45deg)}
+@media(max-width:650px),(max-height:492px){
+ #desk>button,#desk #deskDo,#tillStatus,#deskTotal{font-size:13px;padding:5px 9px;border-radius:13px}
+ #desk [lang=en],#desk [lang=ja-Latn],#tillProgress{font-size:11px}
+ #deskTotal strong{font-size:16px}
+ #tillProgress{padding:1px 6px;margin-top:2px}
+ #desk #deskDo{max-width:42%;min-width:34%}
+}
+@media(max-width:475px) and (orientation:portrait){
+ #tillStatus{max-width:56%}
+ #desk #deskDo{max-width:75%;min-width:54%;bottom:calc(var(--bottom) + 88px);padding:9px;font-size:16px}
+ #desk #deskDo [lang=en],#desk #deskDo [lang=ja-Latn]{font-size:13px}
+}
+
+body.working #bottom{max-width:900px;bottom:max(7px,env(safe-area-inset-bottom))}
+body.working #panel.lesson{width:min(880px,95vw);max-height:54dvh;overflow:auto}
+body.working #panel.lesson>*{min-width:0}
+body.working #bill{grid-column:1/-1}
+body.working #choices button{white-space:normal}
+body.working:has(#desk:not([hidden])) #dm-reward{display:none}
+body.working .dm-hud #dm-reward:not([hidden]){left:10px;transform:none;font-size:11px;max-width:36vw}
+body.working .dm-hud #dm-reward img{display:none}
+@media(max-width:620px){
+ body.working .dm-hud #dm-reward .dm-seal{display:none}
+ body.working .dm-hud #dm-reward strong{font-size:12px}
+}
+@media(orientation:landscape) and (max-height:480px){
+ #desk #deskDo{bottom:6px;min-height:0;padding:4px 14px}
+ #desk #deskDo [lang=ja-Latn]{font-size:10px}
+}
+#tillOrigin{position:absolute;translate:-50% -50%;border:2px solid white;width:14px;height:14px;border-radius:50%;background:#ffba3d;box-shadow:0 0 0 5px #ffc33166,0 1px 3px #673726}
+#tillTrace{background:#fff5bc;filter:drop-shadow(0 1px 2px #865219)}
+#tillTarget{box-shadow:0 1px 4px #894410,inset 0 0 0 2px #d8982b85}
+#desk #deskDo:disabled{pointer-events:auto}
+body.working #panel #choices button[disabled]{opacity:.6}
+
 </style><link rel="stylesheet" href="daily.css?v=1"><body data-mission-game><div id="ui"><div id="head">
 <button id="loc" title="行き先を選ぶ（M） · Places (M)" class="pill"><i class="flower"></i><span id="place">駅前広場<span lang="en">Station Plaza</span></span>⌄</button>
 <button id="townMap"><span lang="ja">行き先</span><span lang="en">Places</span></button><button id="guide" title="目的地まで自動で歩く · Walk to destination"><span id="arrow">↑</span><span id="target">コンビニへ<span lang="en">Store</span></span><span id="distance"></span></button>
@@ -419,7 +475,16 @@ body.atBooth #panel.ordering #phrase [lang=ja-Latn]{font-size:12px}
 <div id="consent" hidden>話すたびにマイクを押してください。ブラウザの音声認識サービスに声が送られる場合があります。ゲームには音声や会話を保存しません。<span lang="en">Tap the mic for each turn. Your browser may send audio to a speech service. The game doesn’t save audio or chats.</span><div class="vbar"><button id="startVoice"><span lang="ja">マイクを使う</span><span lang="en">Use mic</span></button><button id="dismiss"><span lang="ja">閉じる</span><span lang="en">Close</span></button></div></div>
 <form id="typed" hidden><input id="spoken" lang="ja" placeholder="日本語で入力 · Type in Japanese" aria-label="日本語で入力 · Type in Japanese" maxlength="160" autocomplete="off" autocapitalize="off" spellcheck="false"><button><span lang="ja">送る</span><span lang="en">Send</span></button></form></div>
 <div id="bill" hidden></div><div id="items" hidden></div><div id="phrase" hidden></div><div id="choices"></div></div><button id="action" hidden></button><div id="tips"></div></div></div>
-<div id="cinemaUI" hidden><button id="skipFilm">終了 <span lang="en">Exit</span></button><div id="subtitle"></div><div id="filmProgress"></div></div><div id="meal" hidden><div id="dish"></div><button id="exitMeal"></button><button id="bite"></button><details id="biteVoice" hidden><summary>話す · Speak</summary></details></div><script src="daily.js?v=1"></script><script src="hinata-d65ca5741067.js"></script></body></html>
+<section id="desk" hidden>
+ <div id="tillStatus"><div id="tillProduct"></div><div id="tillProgress"></div></div>
+ <button id="leaveDesk"></button>
+ <div id="tillOrigin"></div><div id="tillTrace"><b></b></div><div id="tillTarget"></div>
+ <button id="deskSound"></button>
+ <button id="deskDo" aria-live="polite"></button>
+ <div id="deskTotal"><div id="bagRule"></div><strong></strong></div>
+</section>
+
+<div id="cinemaUI" hidden><button id="skipFilm">終了 <span lang="en">Exit</span></button><div id="subtitle"></div><div id="filmProgress"></div></div><div id="meal" hidden><div id="dish"></div><button id="exitMeal"></button><button id="bite"></button><details id="biteVoice" hidden><summary>話す · Speak</summary></details></div><script src="daily.js?v=1"></script><script src="hinata-60b3d5cd1889.js"></script></body></html>
 <!-- Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
