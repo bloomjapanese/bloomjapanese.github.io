@@ -324,6 +324,67 @@ body:has(#panel:not([hidden])) #openPhone{display:none}
 
 
 @media(min-width:761px){body:has(#action[data-speaker^="交番"]:not([hidden])) .dm-hud #dm-chip{left:clamp(13px,2.6vw,32px);top:calc(clamp(13px,2.6vw,32px) + 113px)}}
+
+body.atBooth #head,body.atBooth #dm-chip{display:none}
+body.atBooth #bottom{position:fixed;bottom:1.8dvh;left:auto;right:1.6vw;transform:none;width:min(49vw,574px);max-width:none}
+body.atBooth #panel.lesson{box-sizing:border-box;display:block;width:100%;max-height:96dvh;overflow:auto;padding:13px 15px;background:#fff9eafa;border:3px solid #27564e;box-shadow:inset 0 0 0 2px #f1c77b,0 8px 34px #2418204a}
+body.atBooth #who{color:#28564b}
+body.atBooth #items:not([hidden]){grid-template-columns:repeat(auto-fit,minmax(min(100%,221px),1fr));max-height:39dvh}
+body.atBooth #items canvas{position:static;display:block;width:56px;height:46px;border-radius:9px;flex:none}
+body.atBooth #items .pick{padding:5px;gap:5px}
+body.atBooth .item{border:1px solid #e7cf9b}
+body.atBooth .item.picked{border-color:#248979}
+body.atBooth #choices button:first-child{background:#215e54;color:white}
+body.atBooth #choices button:first-child span{color:inherit}
+body.atBooth #choices{position:sticky;bottom:-13px;padding:7px 0 12px;background:#fff9ea;z-index:2}
+@media(max-width:809px) and (max-aspect-ratio:131/100){
+ body.atBooth #bottom{width:97vw;bottom:max(5px,env(safe-area-inset-bottom))}
+ body.atBooth #panel.lesson{max-height:58dvh;padding:9px 10px}
+ body.atBooth #panel.ordering #items{max-height:27dvh}
+ body.atBooth #choices{bottom:-9px}
+}
+
+
+body.atBooth #panel.ordering #items{grid-template-columns:repeat(2,minmax(0,1fr));max-height:42dvh}
+body.atBooth #panel.ordering #phrase{max-height:10dvh}
+body.atBooth #panel.ordering #voice{padding:3px 6px}
+body.atBooth #panel.ordering #choices{position:static;padding:5px 0 1px}
+body.atBooth #panel.ordering #choices button{min-height:36px;padding:5px}
+body.atBooth #panel.ordering .pick div{font-size:14px;overflow-wrap:anywhere}
+body.atBooth #panel.ordering .picked{position:relative;padding-bottom:22px}
+body.atBooth #panel.ordering .picked .minus{position:absolute;bottom:2px;right:1px;height:26px}
+body.atBooth #panel.ordering .pick strong{font-size:13px}
+body.atBooth #panel.ordering #items canvas{width:44px;height:36px}
+@media(max-height:700px),(max-width:809px){
+ body.atBooth #panel.ordering #speech{display:none}
+ body.atBooth #panel.ordering #items{max-height:32dvh}
+ body.atBooth #panel.ordering #who{font-size:14px}
+ body.atBooth #panel.ordering #items .pick{padding:5px 3px;gap:3px}
+ body.atBooth #panel.ordering .pick [lang=ja-Latn]{font-size:11px}
+}
+@media(max-width:430px),(min-width:810px) and (max-width:875px){
+ body.atBooth #panel.ordering #items canvas{width:34px;height:29px}
+ body.atBooth #panel.ordering #items .pick div{font-size:12px}
+}
+
+
+body.atBooth #panel.ordering{display:flex;flex-direction:column;gap:4px}
+body.atBooth #panel.ordering #items{min-height:94px;flex:1 1 auto}
+body.atBooth #panel.ordering #who,body.atBooth #panel.ordering #bill{flex:none}
+@media(max-height:465px){
+ body.atBooth #panel.ordering #voiceNote:has(.jp){max-height:40px}
+ body.atBooth #panel.ordering #items{grid-template-columns:1fr}
+}
+
+
+body.atBooth #panel.ordering:has(#phrase:not([hidden])) #voiceNote:has(.jp){display:none}
+body.atBooth #panel.ordering #choices{bottom:0;flex-shrink:0}
+body.atBooth #panel.ordering #phrase{font-size:14px;line-height:1.36;padding:5px 9px}
+body.atBooth #panel.ordering #phrase [lang=en]{font-size:12px}
+body.atBooth #panel.ordering #phrase [lang=ja-Latn]{font-size:12px}
+#rideTitle [lang=en]{color:white}
+#rideTitle [lang=ja-Latn]{color:#ffe49e}
+
 </style><link rel="stylesheet" href="daily.css?v=1"><body data-mission-game><div id="ui"><div id="head">
 <button id="loc" title="行き先を選ぶ（M） · Places (M)" class="pill"><i class="flower"></i><span id="place">駅前広場<span lang="en">Station Plaza</span></span>⌄</button>
 <button id="townMap"><span lang="ja">行き先</span><span lang="en">Places</span></button><button id="guide" title="目的地まで自動で歩く · Walk to destination"><span id="arrow">↑</span><span id="target">コンビニへ<span lang="en">Store</span></span><span id="distance"></span></button>
@@ -337,7 +398,7 @@ body:has(#panel:not([hidden])) #openPhone{display:none}
 <div id="consent" hidden>話すたびにマイクを押してください。ブラウザの音声認識サービスに声が送られる場合があります。ゲームには音声や会話を保存しません。<span lang="en">Tap the mic for each turn. Your browser may send audio to a speech service. The game doesn’t save audio or chats.</span><div class="vbar"><button id="startVoice"><span lang="ja">マイクを使う</span><span lang="en">Use mic</span></button><button id="dismiss"><span lang="ja">閉じる</span><span lang="en">Close</span></button></div></div>
 <form id="typed" hidden><input id="spoken" lang="ja" placeholder="日本語で入力 · Type in Japanese" aria-label="日本語で入力 · Type in Japanese" maxlength="160" autocomplete="off" autocapitalize="off" spellcheck="false"><button><span lang="ja">送る</span><span lang="en">Send</span></button></form></div>
 <div id="bill" hidden></div><div id="items" hidden></div><div id="phrase" hidden></div><div id="choices"></div></div><button id="action" hidden></button><div id="tips"></div></div></div>
-<div id="cinemaUI" hidden><button id="skipFilm">終了 <span lang="en">Exit</span></button><div id="subtitle"></div><div id="filmProgress"></div></div><div id="meal" hidden><div id="dish"></div><button id="exitMeal"></button><button id="bite"></button><details id="biteVoice" hidden><summary>話す · Speak</summary></details></div><script src="daily.js?v=1"></script><script src="hinata-d2252f05917a.js"></script></body></html>
+<div id="cinemaUI" hidden><button id="skipFilm">終了 <span lang="en">Exit</span></button><div id="subtitle"></div><div id="filmProgress"></div></div><div id="meal" hidden><div id="dish"></div><button id="exitMeal"></button><button id="bite"></button><details id="biteVoice" hidden><summary>話す · Speak</summary></details></div><script src="daily.js?v=1"></script><script src="hinata-b20a39b309fb.js"></script></body></html>
 <!-- Copyright 2020 The Jost Project Authors (https://github.com/indestructible-type)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
