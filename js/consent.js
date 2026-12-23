@@ -30,9 +30,9 @@
     lastPage = name;
     var url = location.origin + location.pathname + '#' + name;
     // Canonical routes exclude visitor-supplied queries and arbitrary hashes.
-    window.gtag('set', {page_location:url, page_title:pageNames[name] + ' · Japanese with Daisy'});
+    window.gtag('set', {page_location:url, page_title:pageNames[name] + ' · Bloom JP'});
     window.gtag('event', 'page_view', {
-      page_title:pageNames[name] + ' · Japanese with Daisy', page_location:url,
+      page_title:pageNames[name] + ' · Bloom JP', page_location:url,
       page_referrer:previous ? location.origin + location.pathname + '#' + previous : referrer()
     });
   }

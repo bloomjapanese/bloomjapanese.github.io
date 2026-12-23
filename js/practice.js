@@ -41,9 +41,9 @@ const themes=[
 async function initArt(){
   if(started)return;
   started=true;
-  const files=['brand/jwd-clay-navy',...themes.flatMap(t=>['european-clay/'+t[2],'clay/'+t[3],'clay/'+t[4]])];
+  const files=['brand/bloom-jp',...themes.flatMap(t=>['european-clay/'+t[2],'clay/'+t[3],'clay/'+t[4]])];
   await Promise.allSettled(files.map(async file=>{
-    const img=new Image();img.src='img/'+file+'.webp';await img.decode();art[file.split('/')[1]]=img;
+    const img=new Image();img.src='img/'+file+(file==='brand/bloom-jp'?'.png':'.webp');await img.decode();art[file.split('/')[1]]=img;
   }));
   await Promise.allSettled([document.fonts.load('700 64px Nunito'),document.fonts.load('600 100px Klee','カタカナ')]);
   cardReady=true;drawCard();
@@ -74,8 +74,8 @@ function drawCard(){
   const demo=!name&&!kat;
   text(demo?'エミリー':kat,416,166,'600 @px Klee,sans-serif',1035);
   text(demo?'Emily':name,593,74,'700 @px Nunito,sans-serif',848);
-  if(art['jwd-clay-navy'])image('jwd-clay-navy',470,777,500,65);
-  else text('Japanese with Daisy',808,42,'700 @px Nunito',620);
+  if(art['bloom-jp'])image('bloom-jp',556,766,328,88);
+  else text('Bloom JP',808,42,'700 @px Nunito',620);
   canvas.setAttribute('aria-label',demo?'Example card for Emily, エミリー':name+' · '+kat);
 }
 latin.oninput=()=>{jp.value=window.DaisyName(latin.value).slice(0,44);drawCard()};
@@ -300,7 +300,7 @@ function openPractice(){
   if(active==='quiz' && !quiz.childElementCount){if(result)showResult();else restart()}
   if(active==='garden')garden();
   const pane=document.querySelector('.pr-pane:not([hidden])');
-  document.title=pane.querySelector('h1').textContent+' · Japanese with Daisy';
+  document.title=pane.querySelector('h1').textContent+' · Bloom JP';
   requestAnimationFrame(()=>{
     if(!active)return;
     window.scrollTo({top:0,behavior:'instant'});
