@@ -14,7 +14,7 @@ function show({focus=false}={}){
   const current=views.find(view=>view.dataset.view===name);
   views.forEach(view=>{view.hidden=view!==current;});
   document.querySelectorAll('[data-link]').forEach(link=>{if(link.dataset.link===name)link.setAttribute('aria-current','page');else link.removeAttribute('aria-current');});
-  document.title=`${titles[name]} · Bloom JP`;
+  document.title=`${titles[name]} · Bloom Japanese`;
   closeMenu();
   requestAnimationFrame(()=>{
     if(name==='practice')return;
