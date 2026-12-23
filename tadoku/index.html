@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="ja">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wisdom of Japanese Fables ｜ 語り部の間</title>
+<meta name="description" content="Read Japanese folktales and classic stories with narration, furigana and English translations. 日本の昔話と名作を、語り部の部屋で。">
+<link rel="stylesheet" href="shelf.css"></head>
+<body>
+<header><div class="stage"><img class="room" src="room1.jpg" alt="古時計とろうそくに囲まれた、フード姿の語り部。膝の上には一冊の本。" fetchpriority="high">
+<div class="welcome">
+<div class="mark"><svg aria-hidden="true" viewBox="0 0 76 55" width="51"><path fill="#b78a57" d="M37 28 48 1 55 33 39 45Z"/><path fill="#f4deb1" d="M1 22 18 11 38 34 74 20 42 47 29 43 17 17Z"/><path fill="#ba884c" d="M18 11 17 17 29 43 38 34Z"/><path fill="#e6b879" d="m38 34-24-30 28 43Z"/><path fill="#fae5b9" d="M14 4 53 27 42 47Z"/><path fill="#a67542" d="M53 27 74 20 42 47Z"/></svg>語り部の間</div>
+<h1 lang="en">Wisdom <i>of</i><br>Japanese Fables</h1>
+<div class="rule" aria-hidden="true">✧</div>
+<p>今夜は、どのお話をしましょうか。<span lang="en">Which story shall I tell you tonight?</span></p>
+<button id="choose" aria-haspopup="dialog"><span aria-hidden="true">✧</span> 語り部におまかせ <b lang="en">Choose for me</b></button>
+</div></div></header>
+<main>
+<section aria-labelledby="books">
+<div class="tools">
+<h2 id="books">物語の本棚<span lang="en">Story library</span></h2>
+<div role="group" aria-label="レベル / Reading level" id="levels">
+<button aria-pressed="true">すべて<span>All</span></button>
+<button aria-pressed="false">初級<span>Beginner</span></button>
+<button aria-pressed="false">中級<span>Intermediate</span></button>
+<button aria-pressed="false">上級<span>Advanced</span></button></div>
+<button id="help" aria-haspopup="dialog"><span>？</span> 読み方 <i lang="en">How to read</i></button>
+</div>
+<div id="grid"><article data-level="1" id="usagi" style="--ribbon:#873e2e">
+ <button class="cover" aria-haspopup="dialog" aria-label="うさぎとカメ · The Rabbit and the Turtle · N5〜N4"><span class="ill"><img src="usagi/img/hero.jpg" alt="" loading="eager"></span><span class="ribbon">01</span>
+ <span class="ttl">うさぎとカメ<span class="en">The Rabbit and the Turtle</span></span><span class="details"><b>N5〜N4</b><span>約10分 <i lang="en">~10 min</i></span><em>→</em></span></button>
+ <template><p class="by">イソップ物語より <span class="en">from Aesop's Fables</span></p><p class="syn">足の速いうさぎと、足のおそいカメが、かけっこをします。<span class="en">A fast rabbit and a slow turtle run a race. Who will win?</span></p><div class="meta"><span>JLPT N5〜N4</span><span>約10分 <b>~10 min</b></span><span>2回 <b>2 parts</b></span><span>約1,000字 <b>~1,000 characters</b></span><span>漢字48種類 <b>48 different kanji</b></span></div><a href="usagi/index.html">この本を開く　<span lang="en">Open book</span>　→</a></template></article>
+<article data-level="1" id="tsuru" style="--ribbon:#345161">
+ <button class="cover" aria-haspopup="dialog" aria-label="鶴の恩返し · The Crane&#x27;s Gift of Thanks · N5〜N4"><span class="ill"><img src="tsuru/img/hero.jpg" alt="" loading="eager"></span><span class="ribbon">02</span>
+ <span class="ttl"><ruby>鶴<rt>つる</rt></ruby>の<ruby>恩返<rt>おんがえ</rt></ruby>し<span class="en">The Crane's Gift of Thanks</span></span><span class="details"><b>N5〜N4</b><span>約10分 <i lang="en">~10 min</i></span><em>→</em></span></button>
+ <template><p class="by">日本の昔話より <span class="en">a Japanese folk tale</span></p><p class="syn">やさしいおじいさんが、わなにかかった鶴をたすけます。その夜、きれいなむすめがたずねてきて……。<span class="en">A kind old man saves a crane caught in a trap. That night, a beautiful young woman comes to visit...</span></p><div class="meta"><span>JLPT N5〜N4</span><span>約10分 <b>~10 min</b></span><span>4回 <b>4 parts</b></span><span>約1,200字 <b>~1,200 characters</b></span><span>漢字45種類 <b>45 different kanji</b></span></div><a href="tsuru/index.html">この本を開く　<span lang="en">Open book</span>　→</a></template></article>
+<article data-level="1" id="tebukuro" style="--ribbon:#884334">
+ <button class="cover" aria-haspopup="dialog" aria-label="手袋を買いに · Buying Mittens · N4〜N3"><span class="ill"><img src="tebukuro/img/hero.jpg" alt="" loading="eager"></span><span class="ribbon">03</span>
+ <span class="ttl"><ruby>手袋<rt>てぶくろ</rt></ruby>を<ruby>買<rt>か</rt></ruby>いに<span class="en">Buying Mittens</span></span><span class="details"><b>N4〜N3</b><span>約25分 <i lang="en">~25 min</i></span><em>→</em></span></button>
+ <template><p class="by"><ruby>新美南吉<rt>にいみなんきち</rt></ruby> <span class="en">Niimi Nankichi</span></p><p class="syn">雪で手が冷たくなった子狐のために、お母さん狐は、町で手袋を買おうと思います。<span class="en">The little fox's paws are cold from the snow, so his mother decides to buy him mittens in the human town.</span></p><div class="meta"><span>JLPT N4〜N3</span><span>約25分 <b>~25 min</b></span><span>3回 <b>3 parts</b></span><span>約3,700字 <b>~3,700 characters</b></span><span>漢字157種類 <b>157 different kanji</b></span></div><a href="tebukuro/index.html">この本を開く　<span lang="en">Open book</span>　→</a></template></article>
+<article data-level="1" id="momotaro" style="--ribbon:#69425a">
+ <button class="cover" aria-haspopup="dialog" aria-label="桃太郎 · Momotaro, the Peach Boy · N4〜N3"><span class="ill"><img src="momotaro/img/hero.jpg" alt="" loading="eager"></span><span class="ribbon">04</span>
+ <span class="ttl"><ruby>桃太郎<rt>ももたろう</rt></ruby><span class="en">Momotaro, the Peach Boy</span></span><span class="details"><b>N4〜N3</b><span>約35分 <i lang="en">~35 min</i></span><em>→</em></span></button>
+ <template><p class="by"><ruby>楠山正雄<rt>くすやままさお</rt></ruby> <span class="en">Kusuyama Masao</span></p><p class="syn">川を流れてきた大きな桃から、男の子が生まれます。強い子に育った桃太郎は、「鬼が島」の話を聞いて……。<span class="en">A boy is born from a big peach that came floating down the river. He grows up strong, and one day he hears about "Oni Island"...</span></p><div class="meta"><span>JLPT N4〜N3</span><span>約35分 <b>~35 min</b></span><span>6回 <b>6 parts</b></span><span>約5,300字 <b>~5,300 characters</b></span><span>漢字228種類 <b>228 different kanji</b></span></div><a href="momotaro/index.html">この本を開く　<span lang="en">Open book</span>　→</a></template></article>
+<article data-level="2" id="gon" style="--ribbon:#7f391f">
+ <button class="cover" aria-haspopup="dialog" aria-label="ごんぎつね · Gon the Fox · N3〜N2"><span class="ill"><img src="gon/img/hero.jpg" alt="" loading="lazy"></span><span class="ribbon">05</span>
+ <span class="ttl">ごんぎつね<span class="en">Gon the Fox</span></span><span class="details"><b>N3〜N2</b><span>約35分 <i lang="en">~35 min</i></span><em>→</em></span></button>
+ <template><p class="by"><ruby>新美南吉<rt>にいみなんきち</rt></ruby> <span class="en">Niimi Nankichi</span></p><p class="syn">いたずらが好きな子ぎつねのごんと、兵十のお話です。<span class="en">Gon, a lonely little fox who loves tricks, tries to make up for a prank he played on Hyoju.</span></p><div class="meta"><span>JLPT N3〜N2</span><span>約35分 <b>~35 min</b></span><span>6回 <b>6 parts</b></span><span>約4,900字 <b>~4,900 characters</b></span><span>漢字203種類 <b>203 different kanji</b></span></div><a href="gon/index.html">この本を開く　<span lang="en">Open book</span>　→</a></template></article>
+<article data-level="2" id="kumo" style="--ribbon:#3e4c4c">
+ <button class="cover" aria-haspopup="dialog" aria-label="蜘蛛の糸 · The Spider&#x27;s Thread · N3〜N2"><span class="ill"><img src="kumo/img/hero.jpg" alt="" loading="lazy"></span><span class="ribbon">06</span>
+ <span class="ttl"><ruby>蜘蛛<rt>くも</rt></ruby>の<ruby>糸<rt>いと</rt></ruby><span class="en">The Spider's Thread</span></span><span class="details"><b>N3〜N2</b><span>約20分 <i lang="en">~20 min</i></span><em>→</em></span></button>
+ <template><p class="by"><ruby>芥川龍之介<rt>あくたがわりゅうのすけ</rt></ruby> <span class="en">Akutagawa Ryunosuke</span></p><p class="syn">お<ruby>釈迦<rt>しゃか</rt></ruby>さまが、地獄にいる男に一本の蜘蛛の糸を下ろします。<span class="en">The Buddha lowers a single spider's thread into Hell to save a robber who once spared a spider.</span></p><div class="meta"><span>JLPT N3〜N2</span><span>約20分 <b>~20 min</b></span><span>2回 <b>2 parts</b></span><span>約3,000字 <b>~3,000 characters</b></span><span>漢字175種類 <b>175 different kanji</b></span></div><a href="kumo/index.html">この本を開く　<span lang="en">Open book</span>　→</a></template></article>
+<article data-level="2" id="chumon" style="--ribbon:#89512c">
+ <button class="cover" aria-haspopup="dialog" aria-label="注文の多い料理店 · The Restaurant of Many Orders · N3〜N2"><span class="ill"><img src="chumon/img/hero.jpg" alt="" loading="lazy"></span><span class="ribbon">07</span>
+ <span class="ttl"><ruby>注文<rt>ちゅうもん</rt></ruby>の<ruby>多<rt>おお</rt></ruby>い<ruby>料理店<rt>りょうりてん</rt></ruby><span class="en">The Restaurant of Many Orders</span></span><span class="details"><b>N3〜N2</b><span>約35分 <i lang="en">~35 min</i></span><em>→</em></span></button>
+ <template><p class="by"><ruby>宮沢賢治<rt>みやざわけんじ</rt></ruby> <span class="en">Miyazawa Kenji</span></p><p class="syn">山で道にまよった二人の紳士が、ふしぎなレストランを見つけます。<span class="en">Two hunters lost in the mountains find a strange restaurant with many unusual requests.</span></p><div class="meta"><span>JLPT N3〜N2</span><span>約35分 <b>~35 min</b></span><span>4回 <b>4 parts</b></span><span>約5,500字 <b>~5,500 characters</b></span><span>漢字285種類 <b>285 different kanji</b></span></div><a href="chumon/index.html">この本を開く　<span lang="en">Open book</span>　→</a></template></article>
+<article data-level="2" id="budo" style="--ribbon:#574562">
+ <button class="cover" aria-haspopup="dialog" aria-label="一房の葡萄 · A Bunch of Grapes · N3〜N2"><span class="ill"><img src="budo/img/hero.jpg" alt="" loading="lazy"></span><span class="ribbon">08</span>
+ <span class="ttl"><ruby>一房<rt>ひとふさ</rt></ruby>の<ruby>葡萄<rt>ぶどう</rt></ruby><span class="en">A Bunch of Grapes</span></span><span class="details"><b>N3〜N2</b><span>約50分 <i lang="en">~50 min</i></span><em>→</em></span></button>
+ <template><p class="by"><ruby>有島武郎<rt>ありしまたけお</rt></ruby> <span class="en">Arishima Takeo</span></p><p class="syn">横浜の学校に通う「ぼく」は、友だちのジムの外国の絵の具が、ほしくてたまりません。<span class="en">A boy at a school in Yokohama longs for his friend Jim's beautiful foreign paints.</span></p><div class="meta"><span>JLPT N3〜N2</span><span>約50分 <b>~50 min</b></span><span>3回 <b>3 parts</b></span><span>約6,900字 <b>~6,900 characters</b></span><span>漢字246種類 <b>246 different kanji</b></span></div><a href="budo/index.html">この本を開く　<span lang="en">Open book</span>　→</a></template></article>
+<article data-level="2" id="yodaka" style="--ribbon:#374863">
+ <button class="cover" aria-haspopup="dialog" aria-label="よだかの星 · The Nighthawk Star · N3"><span class="ill"><img src="yodaka/img/hero.jpg" alt="" loading="lazy"></span><span class="ribbon">09</span>
+ <span class="ttl">よだかの<ruby>星<rt>ほし</rt></ruby><span class="en">The Nighthawk Star</span></span><span class="details"><b>N3</b><span>約40分 <i lang="en">~40 min</i></span><em>→</em></span></button>
+ <template><p class="by"><ruby>宮沢賢治<rt>みやざわけんじ</rt></ruby> <span class="en">Miyazawa Kenji</span></p><p class="syn">みにくいと言われるよだかは、名前のことで、強いたかににらまれてしまいます。<span class="en">The Nighthawk, mocked for his looks, angers the mighty hawk just because of his name.</span></p><div class="meta"><span>JLPT N3</span><span>約40分 <b>~40 min</b></span><span>3回 <b>3 parts</b></span><span>約5,400字 <b>~5,400 characters</b></span><span>漢字197種類 <b>197 different kanji</b></span></div><a href="yodaka/index.html">この本を開く　<span lang="en">Open book</span>　→</a></template></article>
+<article data-level="3" id="yotsuya" style="--ribbon:#732d31">
+ <button class="cover" aria-haspopup="dialog" aria-label="四谷怪談 · The Ghost Story of Yotsuya · N2〜N1"><span class="ill"><img src="yotsuya/img/hero.jpg" alt="" loading="lazy"></span><span class="ribbon">10</span>
+ <span class="ttl"><ruby>四谷怪談<rt>よつやかいだん</rt></ruby><span class="en">The Ghost Story of Yotsuya</span></span><span class="details"><b>N2〜N1</b><span>約35分 <i lang="en">~35 min</i></span><em>→</em></span></button>
+ <template><p class="by"><ruby>田中貢太郎<rt>たなかこうたろう</rt></ruby> <span class="en">Tanaka Kotaro</span></p><p class="syn">江戸の四谷。病気で顔が変わったお岩の家に、婿の伊右衛門がやって来ますが……。<span class="en">In old Edo, a rōnin marries into the family of Oiwa, whose face was changed by illness. The story behind Japan's most famous ghost.</span></p><div class="meta"><span>JLPT N2〜N1</span><span>約35分 <b>~35 min</b></span><span>6回 <b>6 parts</b></span><span>約7,400字 <b>~7,400 characters</b></span><span>漢字475種類 <b>475 different kanji</b></span></div><a href="yotsuya/index.html">この本を開く　<span lang="en">Open book</span>　→</a></template></article>
+<article data-level="3" id="toshishun" style="--ribbon:#546044">
+ <button class="cover" aria-haspopup="dialog" aria-label="杜子春 · Du Zichun (Toshishun) · N2〜N1"><span class="ill"><img src="toshishun/img/hero.jpg" alt="" loading="lazy"></span><span class="ribbon">11</span>
+ <span class="ttl"><ruby>杜子春<rt>とししゅん</rt></ruby><span class="en">Du Zichun (Toshishun)</span></span><span class="details"><b>N2〜N1</b><span>約50分 <i lang="en">~50 min</i></span><em>→</em></span></button>
+ <template><p class="by"><ruby>芥川龍之介<rt>あくたがわりゅうのすけ</rt></ruby> <span class="en">Akutagawa Ryunosuke</span></p><p class="syn">お金持ちになっても、人は冷たい。若者は仙人になろうとしますが……。<span class="en">Tired of cold-hearted people, a young man tries to become an immortal. The one rule: never make a sound.</span></p><div class="meta"><span>JLPT N2〜N1</span><span>約50分 <b>~50 min</b></span><span>6回 <b>6 parts</b></span><span>約9,500字 <b>~9,500 characters</b></span><span>漢字607種類 <b>607 different kanji</b></span></div><a href="toshishun/index.html">この本を開く　<span lang="en">Open book</span>　→</a></template></article></div>
+</section>
+<footer>日本の昔話と名作文学を、静かな朗読で。<span lang="en">Quiet readings of Japanese folktales and literary classics.</span></footer>
+</main>
+<dialog id="preview" aria-labelledby="title"><button class="close" aria-label="閉じる Close">×</button>
+<img id="scene" alt=""><section><h2 id="title"></h2><div id="bio"></div></section></dialog>
+<dialog id="guide" aria-labelledby="guide-title"><button class="close" aria-label="閉じる Close">×</button><section>
+<h2 id="guide-title">読み方<span lang="en">How to read</span></h2>
+<p>表紙を選んで、あらすじを読んでみてください。<span class="en">Select a cover to see what the story is about.</span></p>
+<ul class="how">
+<li>ふりがな ON/OFF<span class="en">furigana toggle</span></li>
+<li>文をタップで英訳<span class="en">tap a phrase for English</span></li>
+<li>音声つき<span class="en">audio with speed control</span></li>
+<li>やさしい版<span class="en">easy version</span></li>
+<li>文法・文化ノート<span class="en">grammar &amp; culture notes</span></li>
+<li>クイズ・単語リスト<span class="en">quiz &amp; word list</span></li>
+</ul><p class="lead small">読む時間は、日本語を勉強している人が辞書なしで読むときの目安です（初級は1分に約100字、中級は約150字、上級は約200字）。<span class="en">Reading times are estimates for learners reading without a dictionary (about 100 characters a minute at beginner level, 150 at intermediate and 200 at advanced).</span></p></section></dialog>
+<script>
+const $=s=>document.querySelector(s), all=[...document.querySelectorAll('article')], levels=[...document.querySelectorAll('#levels button')];
+function filter(n){
+ levels.forEach((b,i)=>b.setAttribute('aria-pressed',n===i));
+ all.forEach(b=>b.hidden=!!n && b.dataset.level!=n);
+ try{sessionStorage.setItem('fablesLevel',n)}catch{}
+}
+try{filter(+sessionStorage.getItem('fablesLevel')||0)}catch{}
+levels.forEach((b,i)=>b.onclick=()=>filter(i));
+let last;
+function show(book,magic=false){
+ last=book;
+ $('#scene').src=magic?'room44.jpg':book.querySelector('img').src;
+ $('#scene').alt=magic?'開いた本の光に照らされる語り部。':'';
+ $('#title').innerHTML=book.querySelector('.ttl').innerHTML;
+ $('#bio').replaceChildren(book.querySelector('template').content.cloneNode(true));
+ $('#preview').showModal(); $('#preview').scrollTop=0;
+}
+all.forEach(b=>b.querySelector('button').onclick=()=>show(b));
+$('#choose').onclick=()=>{
+ const pool=all.filter(b=>!b.hidden && b!==last);
+ show(pool[Math.floor(Math.random()*pool.length)]||last,true)
+};
+$('#help').onclick=()=>$('#guide').showModal();
+document.querySelectorAll('dialog').forEach(d=>{
+ d.querySelector('button').onclick=()=>d.close();
+ d.onclick=e=>{if(e.target===d){
+ const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}}
+});
+</script></body></html>
