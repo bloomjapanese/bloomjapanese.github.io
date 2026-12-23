@@ -46,7 +46,7 @@
   }
   function start() {
     // Local previews must never pollute the production property.
-    if (choice !== 'granted' || loaded || !/^G-[A-Z0-9]+$/.test(S.GA_ID) || location.hostname !== 'japanese-with-daisy.github.io') return;
+    if (choice !== 'granted' || loaded || !/^G-[A-Z0-9]+$/.test(S.GA_ID) || location.hostname !== 'bloomjapanese.github.io') return;
     loaded = true;
     window['ga-disable-' + S.GA_ID] = false;
     window.dataLayer = window.dataLayer || [];
