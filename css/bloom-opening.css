@@ -1,0 +1,8 @@
+.top .opening-wrap{position:relative;overflow:visible}
+.top .opening-wrap .logo-home{width:100%;position:relative;display:block}
+.top .opening-wrap canvas{position:absolute;width:102.6%;height:auto;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}
+.top .opening-wrap.moving img{visibility:hidden}
+.top .opening-wrap .logo-sound{cursor:pointer;display:grid;place-items:center;position:absolute;left:100%;top:50%;transform:translateY(-50%);border:0;border-radius:50%;color:#39655d;background:#ffffffa6;width:34px;height:34px;padding:0}
+.top .opening-wrap .logo-sound[hidden]{display:none}
+.top .opening-wrap .logo-sound:hover{background:white}
+@media(max-width:700px){.chapter-demo .top .brand.opening-wrap{width:min(264px,calc(100% - 142px));max-width:calc(100% - 142px);margin-right:34px}}
