@@ -1,0 +1,16 @@
+#cookieBanner:not([hidden]){box-sizing:border-box;inset:50% auto auto 50%;transform:translate(-50%,-50%);width:min(620px,calc(100vw - 32px));max-width:none;max-height:calc(100dvh - 32px);padding:clamp(22px,3vw,36px);font-size:18px;line-height:1.55;filter:drop-shadow(0 10px 25px #30180042)}
+#cookieBanner::backdrop{background:#1c17144f;backdrop-filter:none}
+#cookieBanner:not([hidden]) #cookieTitle{font-size:30px;line-height:1.2}
+#cookieBanner:not([hidden]) p[lang=ja]{font-size:16px;line-height:1.6}
+#cookieBanner:not([hidden]) button{font-size:17px;min-height:54px}
+@media(max-width:650px){#cookieBanner:not([hidden]){width:calc(100vw - 24px);padding:22px;font-size:16px;line-height:1.45}
+#cookieBanner:not([hidden]) #cookieTitle{font-size:26px}
+#cookieBanner:not([hidden]) p[lang=ja]{font-size:14px}
+#cookieBanner:not([hidden]) button{font-size:15px;min-width:0;min-height:50px;padding-inline:7px;flex:1}}
+@media(max-height:620px){#cookieBanner:not([hidden]){font-size:14px;padding:18px}#cookieBanner:not([hidden]) p[lang=ja]{font-size:13px}}
+
+html:has(#cookieBanner[open]){overflow:hidden}
+#cookieBanner{margin:0;text-align:left;color:#39251c}
+#cookieBanner:focus{outline-offset:-5px}
+#cookieBanner button:focus-visible{outline:3px solid #90442a;outline-offset:2px}
+@media(max-height:430px){#cookieBanner:not([hidden]){max-height:calc(100dvh - 14px)}}

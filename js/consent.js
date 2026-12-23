@@ -72,7 +72,14 @@
       }
     });
   }
+  function showBanner() {
+    box.hidden = false;
+    if (typeof box.showModal === 'function' && !box.open) box.showModal();
+    else if (!box.open) box.setAttribute('open','');
+    box.focus({preventScroll:true});
+  }
   function close() {
+    if (box.open && typeof box.close === 'function') box.close();
     box.hidden = true;
     if (returnFocus) { returnFocus.focus({preventScroll:true}); returnFocus = null; }
   }
@@ -86,20 +93,20 @@
   document.getElementById('cookieReject').addEventListener('click', function () { save('denied'); close(); stop(); });
   settings.addEventListener('click', function () {
     returnFocus = settings;
-    box.hidden = false;
+    showBanner();
     document.getElementById(choice === 'granted' ? 'cookieReject' : 'cookieAccept').focus({preventScroll:true});
   });
   box.addEventListener('keydown', function (event) {
-    if (event.key === 'Escape' && choice) close();
+    if (event.key === 'Escape') { event.preventDefault(); close(); }
   });
   window.addEventListener('storage', function (event) {
     if (event.key !== key && event.key !== null) return;
     choice = readChoice();
-    box.hidden = !!choice;
+    if (choice) close(); else showBanner();
     if (choice === 'granted') start(); else stop();
   });
   S.trackPageView = pageView;
   settings.hidden = false;
-  box.hidden = !!choice;
+  if (choice) close(); else showBanner();
   if (choice === 'granted') start(); else clearAnalyticsCookies();
 })();

@@ -201,7 +201,7 @@ body.tate .text .enote{writing-mode:horizontal-tb;width:16em;font-size:14px}
 .gnav button{line-height:1.25;padding:6px 18px!important;min-height:0;height:auto;aspect-ratio:auto;border-radius:999px!important}
 .whole .tn{font-size:15px;background:#FFF6CC;border-radius:10px;padding:10px 14px;line-height:1.6}
 </style>
-<style>.onlybar{margin:6px 0 18px}.onlybar details.only{margin:8px 0}details.only{margin:14px 0;border:1px solid var(--line);border-radius:12px;padding:10px 16px;background:var(--bg)}details.only summary{cursor:pointer;font-weight:700;min-height:32px}details.only .eng{display:inline;margin-left:6px;font-weight:400}.onlyt{max-width:46em;line-height:1.9;font-size:16px}.onlyt p{margin:0 0 .8em}.onlyt[lang=ja]{font-size:17px;line-height:2}.ph-img{aspect-ratio:4/3;display:grid;place-items:center;background:#f1ece0;color:#8a8270;border-radius:12px;font-size:15px;line-height:1.4;text-align:center}.heroimg{margin:0}.heroimg img,.pic img,.ch1 img{width:100%;height:auto;display:block;border-radius:12px}.ch1 img{aspect-ratio:1;object-fit:cover}.back{display:inline-block;margin-bottom:10px;color:var(--gold);font-size:15px;line-height:1.4;text-decoration:none}</style><link rel="stylesheet" href="../reader.css"><link rel="stylesheet" href="/fables/privacy.css?v=1"></head>
+<style>.onlybar{margin:6px 0 18px}.onlybar details.only{margin:8px 0}details.only{margin:14px 0;border:1px solid var(--line);border-radius:12px;padding:10px 16px;background:var(--bg)}details.only summary{cursor:pointer;font-weight:700;min-height:32px}details.only .eng{display:inline;margin-left:6px;font-weight:400}.onlyt{max-width:46em;line-height:1.9;font-size:16px}.onlyt p{margin:0 0 .8em}.onlyt[lang=ja]{font-size:17px;line-height:2}.ph-img{aspect-ratio:4/3;display:grid;place-items:center;background:#f1ece0;color:#8a8270;border-radius:12px;font-size:15px;line-height:1.4;text-align:center}.heroimg{margin:0}.heroimg img,.pic img,.ch1 img{width:100%;height:auto;display:block;border-radius:12px}.ch1 img{aspect-ratio:1;object-fit:cover}.back{display:inline-block;margin-bottom:10px;color:var(--gold);font-size:15px;line-height:1.4;text-decoration:none}</style><link rel="stylesheet" href="../reader.css"><link rel="stylesheet" href="/fables/privacy.css?v=1"><link rel="stylesheet" href="/css/reading-consent.css?v=1"></head>
 <body>
 <div class="hero"><div class="in">
 <div><a class="homelink" href="../index.html">← 物語の本棚<small>Story library</small></a><h1>うさぎとカメ</h1><p class="by">イソップ物語より<span class="eng">The Rabbit and the Turtle, by an Aesop's fable</span></p>
@@ -387,13 +387,13 @@ addEventListener('hashchange',route);route();
 let v=false;try{v=localStorage.getItem('tate')==='1'}catch(e){}set(v);b.addEventListener('click',()=>set(!document.body.classList.contains('tate')));
 document.querySelectorAll('.text').forEach(t=>t.addEventListener('wheel',e=>{if(!document.body.classList.contains('tate')||Math.abs(e.deltaX)>Math.abs(e.deltaY))return;const max=t.scrollWidth-t.clientWidth;if(max<=0)return;const before=t.scrollLeft;t.scrollLeft-=e.deltaY;if(t.scrollLeft!==before)e.preventDefault()},{passive:false}));}</script>
 <div class="reading-privacy"><button id="cookieSettings" type="button" hidden>Cookie settings · Cookie設定</button></div>
-<div id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" aria-describedby="cookieText" hidden>
+<dialog tabindex="-1" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" aria-describedby="cookieText" hidden>
  <strong id="cookieTitle">Cookies</strong>
  <p id="cookieText" lang="en">May we use Google Analytics cookies to count visits and see which stories people read?</p>
  <p lang="ja">訪問数や読まれた作品を集計するために、Google アナリティクスの Cookie を使用してもよろしいですか？</p>
  <div><button type="button" id="cookieAccept">Accept · 同意する</button><button type="button" id="cookieReject">Reject · 拒否する</button></div>
-</div>
+</dialog>
 <script>window.SITE={GA_ID:"G-MHLNJT8THF",fables:true};</script>
-<script defer src="/js/consent.js?v=reading-2"></script>
+<script defer src="/js/consent.js?v=reading-3"></script>
 </body>
 </html>

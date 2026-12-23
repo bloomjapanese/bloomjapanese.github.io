@@ -3,7 +3,7 @@
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wisdom of Japanese Fables ｜ 語り部の間</title>
 <meta name="description" content="Read Japanese folktales and classic stories with narration, furigana and English translations. 日本の昔話と名作を、語り部の部屋で。">
-<link rel="stylesheet" href="shelf.css"><link rel="stylesheet" href="/fables/privacy.css?v=1"></head>
+<link rel="stylesheet" href="shelf.css"><link rel="stylesheet" href="/fables/privacy.css?v=1"><link rel="stylesheet" href="/css/reading-consent.css?v=1"></head>
 <body>
 <header><div class="stage"><img class="room" src="room1.jpg" alt="古時計とろうそくに囲まれた、フード姿の語り部。膝の上には一冊の本。" fetchpriority="high">
 <div class="welcome">
@@ -114,12 +114,12 @@ document.querySelectorAll('dialog').forEach(d=>{
  const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)d.close()}}
 });
 </script><div class="reading-privacy"><button id="cookieSettings" type="button" hidden>Cookie settings · Cookie設定</button></div>
-<div id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" aria-describedby="cookieText" hidden>
+<dialog tabindex="-1" id="cookieBanner" role="dialog" aria-labelledby="cookieTitle" aria-describedby="cookieText" hidden>
  <strong id="cookieTitle">Cookies</strong>
  <p id="cookieText" lang="en">May we use Google Analytics cookies to count visits and see which stories people read?</p>
  <p lang="ja">訪問数や読まれた作品を集計するために、Google アナリティクスの Cookie を使用してもよろしいですか？</p>
  <div><button type="button" id="cookieAccept">Accept · 同意する</button><button type="button" id="cookieReject">Reject · 拒否する</button></div>
-</div>
+</dialog>
 <script>window.SITE={GA_ID:"G-MHLNJT8THF",fables:true};</script>
-<script defer src="/js/consent.js?v=reading-2"></script>
+<script defer src="/js/consent.js?v=reading-3"></script>
 </body></html>
