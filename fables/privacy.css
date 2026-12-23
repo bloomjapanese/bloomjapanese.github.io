@@ -1,0 +1,15 @@
+body:has(#cookieBanner:not([hidden])) #guide{visibility:hidden}
+#cookieBanner[hidden],#cookieSettings[hidden]{display:none!important}
+.reading-privacy{text-align:center;margin:0 0 30px}
+#cookieSettings,#cookieBanner button{cursor:pointer;min-height:44px;font:500 14px/1.4 system-ui,sans-serif;background:transparent;border:0;color:#633328;border-radius:2px;padding:8px}
+#cookieSettings{text-decoration:underline;text-underline-offset:4px}
+#cookieBanner{position:fixed;z-index:10001;bottom:max(14px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);box-sizing:border-box;padding:20px 23px;width:min(520px,calc(100vw - 24px));max-height:calc(100dvh - 32px);overflow:auto;color:#34221d;background:#fff7e6 url(grain.svg);border:1px solid #ab7d4d;outline:1px solid #ddc397;outline-offset:-6px;box-shadow:0 5px 28px #15070747;line-height:1.5;font:15px/1.5 system-ui,sans-serif;text-align:left}
+#cookieBanner strong{font:600 22px Georgia,serif;color:#552b20}
+#cookieBanner p{margin:6px 0;font:inherit}
+#cookieBanner p[lang=ja]{font-size:13px}
+#cookieBanner>div{display:flex;gap:10px;margin-top:14px;flex-wrap:wrap}
+#cookieBanner button{flex:1 1 120px;border:1px solid #67372a;background:#fff9f1;padding-inline:4px}
+#cookieBanner #cookieAccept{background:#67372a;color:white}
+#cookieBanner button:focus-visible,#cookieSettings:focus-visible{outline:3px solid #a75d24;outline-offset:2px}
+@media(max-width:390px){#cookieBanner{padding:15px;font-size:14px}#cookieBanner button{font-size:13px}}
+@media print{#cookieBanner,.reading-privacy{display:none!important}}

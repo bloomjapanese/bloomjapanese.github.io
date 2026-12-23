@@ -18,7 +18,11 @@
     choice = value;
     try { localStorage.setItem(key, value); } catch (_) { /* Keep the choice for this page if storage is unavailable. */ }
   }
+  // Each book is a separate document. Chapter fragments are reading controls.
+  var bookPath = S.fables && /^\/fables\/(?:[a-z]+\/)?(?:index\.html)?$/.test(location.pathname)
+    ? location.pathname.replace(/index\.html$/, '') : '';
   function page() {
+    if (bookPath) return bookPath;
     var name = location.hash.slice(1).split('/')[0];
     if (name === 'main-content') return null;
     return Object.prototype.hasOwnProperty.call(pageNames, name) ? name : 'home';
@@ -28,11 +32,12 @@
     if (choice !== 'granted' || !loaded || !name || lastPage === name) return;
     var previous = lastPage;
     lastPage = name;
-    var url = location.origin + location.pathname + '#' + name;
+    var url = location.origin + (bookPath || location.pathname + '#' + name);
+    var title = bookPath ? (bookPath === '/fables/' ? '多読ライブラリー' : document.title.replace(/ 多読$/, '')) + ' · Wisdom of Japanese Fables' : pageNames[name] + ' · Bloom Japanese';
     // Canonical routes exclude visitor-supplied queries and arbitrary hashes.
-    window.gtag('set', {page_location:url, page_title:pageNames[name] + ' · Bloom Japanese'});
+    window.gtag('set', {page_location:url, page_title:title});
     window.gtag('event', 'page_view', {
-      page_title:pageNames[name] + ' · Bloom Japanese', page_location:url,
+      page_title:title, page_location:url,
       page_referrer:previous ? location.origin + location.pathname + '#' + previous : referrer()
     });
   }
