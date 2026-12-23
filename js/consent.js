@@ -24,7 +24,7 @@
   function page() {
     if (bookPath) return bookPath;
     var name = location.hash.slice(1).split('/')[0];
-    if (name === 'main-content') return null;
+    if (name === 'main-content') return lastPage || 'home';
     return Object.prototype.hasOwnProperty.call(pageNames, name) ? name : 'home';
   }
   function pageView() {
@@ -35,7 +35,18 @@
     var url = location.origin + (bookPath || location.pathname + '#' + name);
     var title = bookPath ? (bookPath === '/fables/' ? '多読ライブラリー' : document.title.replace(/ 多読$/, '')) + ' · Wisdom of Japanese Fables' : pageNames[name] + ' · Bloom Japanese';
     // Canonical routes exclude visitor-supplied queries and arbitrary hashes.
-    window.gtag('set', {page_location:url, page_title:title});
+    window.gtag('set', {page_location:url, page_title:title, page_referrer:previous ? location.origin + location.pathname + '#' + previous : referrer(), allow_google_signals:false, allow_ad_personalization_signals:false});
+    if (!previous) {
+      // Configure exactly once per HTML load. Only later SPA transitions need an explicit event.
+      window.gtag('consent', 'default', {analytics_storage:'denied', ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied'});
+      window.gtag('consent', 'update', {analytics_storage:'granted'});
+      window.gtag('js', new Date());
+      window.gtag('config', S.GA_ID, {
+        send_page_view:true, page_location:url, page_title:title, page_referrer:referrer(),
+        allow_google_signals:false, allow_ad_personalization_signals:false
+      });
+      return;
+    }
     window.gtag('event', 'page_view', {
       page_title:title, page_location:url,
       page_referrer:previous ? location.origin + location.pathname + '#' + previous : referrer()
@@ -51,10 +62,6 @@
     window['ga-disable-' + S.GA_ID] = false;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
-    window.gtag('consent', 'default', {analytics_storage:'denied', ad_storage:'denied', ad_user_data:'denied', ad_personalization:'denied'});
-    window.gtag('consent', 'update', {analytics_storage:'granted'});
-    window.gtag('js', new Date());
-    window.gtag('config', S.GA_ID, {send_page_view:false, allow_google_signals:false, allow_ad_personalization_signals:false, page_referrer:referrer()});
     pageView();
     var script = document.createElement('script');
     script.async = true;
